@@ -1,0 +1,14 @@
+{
+  "name": "libro-ahorro",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public",
+    "db:schema": "wrangler d1 execute libro_ahorro_db --file=./schema.sql --remote",
+    "db:schema:local": "wrangler d1 execute libro_ahorro_db --file=./schema.sql --local"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

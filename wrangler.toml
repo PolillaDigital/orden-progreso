@@ -1,0 +1,8 @@
+name = "libro-ahorro"
+compatibility_date = "2026-07-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "libro_ahorro_db"
+database_id = "REEMPLAZA_ESTO_CON_TU_DATABASE_ID"
