@@ -1,10 +1,10 @@
 {
-  "name": "libro-ahorro",
+  "name": "orden-progreso",
   "private": true,
   "version": "1.0.0",
   "scripts": {
-    "dev": "wrangler pages dev public",
-    "deploy": "wrangler pages deploy public",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
     "db:schema": "wrangler d1 execute libro_ahorro_db --file=./schema.sql --remote",
     "db:schema:local": "wrangler d1 execute libro_ahorro_db --file=./schema.sql --local"
   },

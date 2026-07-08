@@ -1,6 +1,12 @@
 name = "orden-progreso"
-compatibility_date = "2026-07-01"
-pages_build_output_dir = "public"
+compatibility_date = "2026-07-07"
+main = "src/index.js"
+
+[assets]
+directory = "./public/"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
 
 [[d1_databases]]
 binding = "DB"
