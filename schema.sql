@@ -37,7 +37,7 @@ CREATE TABLE IF NOT EXISTS movimientos_ahorro (
   fecha TEXT NOT NULL,
   FOREIGN KEY (cuenta_id) REFERENCES cuentas_ahorro(id)
 );
-CREATE UNIQUE INDEX IF NOT EXISTS idx_movimientos_ahorro_dedupe ON movimientos_ahorro(fecha, monto, cuenta_id, descripcion);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_movimientos_ahorro_dedupe ON movimientos_ahorro(fecha, monto, cuenta_id, motivo);
 
 CREATE TABLE IF NOT EXISTS prestamos (
   id TEXT PRIMARY KEY,

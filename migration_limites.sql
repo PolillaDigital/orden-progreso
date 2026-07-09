@@ -6,7 +6,7 @@ ALTER TABLE perfil ADD COLUMN regla_ingresos_extra TEXT;
 ALTER TABLE movimientos ADD COLUMN extra INTEGER NOT NULL DEFAULT 0;
 
 CREATE UNIQUE INDEX IF NOT EXISTS idx_movimientos_dedupe ON movimientos(fecha, monto, descripcion);
-CREATE UNIQUE INDEX IF NOT EXISTS idx_movimientos_ahorro_dedupe ON movimientos_ahorro(fecha, monto, cuenta_id, descripcion);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_movimientos_ahorro_dedupe ON movimientos_ahorro(fecha, monto, cuenta_id, motivo);
 
 CREATE TABLE IF NOT EXISTS limites (
   categoria TEXT PRIMARY KEY,

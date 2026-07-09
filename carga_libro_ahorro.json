@@ -1,0 +1,4754 @@
+{
+ "config": {
+  "ingresoMensualRecurrente": 1250000,
+  "metaAhorroTotal": 4500000,
+  "umbralAlerta": 0.1,
+  "nota": "Sueldo Bigbuda desde jun 2026. Historial: Ilumina $1,6M ene-feb; Bigbuda $1M + seguro cesantía mar-may.",
+  "reglaIngresosExtra": "Todo ingreso sobre $1.250.000 va a ahorro o diversión, nunca al presupuesto base."
+ },
+ "limites": [
+  {
+   "categoria": "Ahorro",
+   "tipo": "minimo",
+   "porcentaje": 10,
+   "monto": 125000,
+   "regla": "Se aparta el día que llega el ingreso, antes de cualquier gasto"
+  },
+  {
+   "categoria": "Vivienda",
+   "tipo": "maximo",
+   "porcentaje": 40,
+   "monto": 500000,
+   "regla": "Arriendo + gastos comunes + luz + agua + gas"
+  },
+  {
+   "categoria": "Deudas",
+   "tipo": "maximo",
+   "porcentaje": 24,
+   "monto": 300000,
+   "regla": "Crédito BChile + tarjeta Líder/CMR. No sumar deuda nueva"
+  },
+  {
+   "categoria": "Alimentación",
+   "tipo": "maximo",
+   "porcentaje": 12,
+   "monto": 150000,
+   "regla": "Supermercado + almacén/feria"
+  },
+  {
+   "categoria": "Distracciones",
+   "tipo": "maximo",
+   "porcentaje": 5,
+   "monto": 62500,
+   "regla": "Salidas a comer, cine, panoramas, viajes"
+  },
+  {
+   "categoria": "Servicios personales",
+   "tipo": "maximo",
+   "porcentaje": 2,
+   "monto": 25000,
+   "regla": "Celular, internet, apps y suscripciones"
+  },
+  {
+   "categoria": "Transporte",
+   "tipo": "maximo",
+   "porcentaje": 2,
+   "monto": 25000,
+   "regla": "Bencina + transporte público"
+  },
+  {
+   "categoria": "Salud",
+   "tipo": "maximo",
+   "porcentaje": 2,
+   "monto": 25000,
+   "regla": "Seguros + farmacia"
+  },
+  {
+   "categoria": "Resto",
+   "tipo": "maximo",
+   "porcentaje": 3,
+   "monto": 37500,
+   "regla": "Compras varias, transferencias, efectivo, comisiones"
+  }
+ ],
+ "movimientos": [
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 5044,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Interés línea de crédito",
+   "descripcion": "SUCURSAL BTC CARGO INTERES LC CTA CTE",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 151,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Impuestos bancarios",
+   "descripcion": "SUCURSAL BTC IMPUESTO DL 3475",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 6300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 4020,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 14830,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 7700,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC LA PALTA AS LAS CONDES CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 47470,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO MERCADOL Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 4600,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 35362,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Carolina Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "gasto",
+   "monto": 1490,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 13880,
+   "categoria": "Comunicación",
+   "subcategoria": "Celular",
+   "descripcion": "SUCURSAL BTC PAGO WOM Movil",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 18950,
+   "categoria": "Vivienda",
+   "subcategoria": "Gas",
+   "descripcion": "SUCURSAL BTC PAGO Abastible Medidor - Bolet",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 19310,
+   "categoria": "Vivienda",
+   "subcategoria": "Agua",
+   "descripcion": "SUCURSAL BTC PAGO Aguas Andinas",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 12295,
+   "categoria": "Vivienda",
+   "subcategoria": "Luz",
+   "descripcion": "SUCURSAL BTC PAGO Enel",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 3440,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC EL GOLF SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 17577,
+   "categoria": "Salud",
+   "subcategoria": "Farmacia/Medicamentos",
+   "descripcion": "SUCURSAL BTC SALCOBRAND APOQUINDO SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 20931,
+   "categoria": "Salud",
+   "subcategoria": "Seguros",
+   "descripcion": "SUCURSAL BTC MP SEGUROBICEVIDA Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 520000,
+   "categoria": "Vivienda",
+   "subcategoria": "Arriendo",
+   "descripcion": "SUCURSAL BTC Transf. para Susana Vallej",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 81019,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 1290,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC OKM METRO CHILE ESPANA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 7100,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC JAVIER ASTORGA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 5000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC EL ABUELO SPA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 5100,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO HUEVOS Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 17800,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 11200,
+   "categoria": "Distracciones",
+   "subcategoria": "Salidas a comer/Delivery",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO CARLABAR Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO SANTIAGO LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 30000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Carolina Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 4200,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA MAYFE SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 2700,
+   "categoria": "Salud",
+   "subcategoria": "Farmacia/Medicamentos",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO PHARMACE Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC CHILE ESPANA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "gasto",
+   "monto": 40098,
+   "categoria": "Apps y suscripciones",
+   "subcategoria": "Suscripción streaming",
+   "descripcion": "FULL PACK LYON PAYU FLIXBUS SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "ingreso",
+   "monto": 5000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de Carolina Michelle Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-07",
+   "tipo": "gasto",
+   "monto": 5170,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC EL GOLF SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-07",
+   "tipo": "gasto",
+   "monto": 9990,
+   "categoria": "Comunicación",
+   "subcategoria": "Internet",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-07",
+   "tipo": "gasto",
+   "monto": 209929,
+   "categoria": "Deudas",
+   "subcategoria": "Crédito Banco de Chile",
+   "descripcion": "PAP CENTINELA CREDITO S/PAC CENTRAL",
+   "banco": "Banco de Chile",
+   "cuenta": "Cta Vista 23324277"
+  },
+  {
+   "fecha": "2026-01-08",
+   "tipo": "gasto",
+   "monto": 87447,
+   "categoria": "Vivienda",
+   "subcategoria": "Gastos comunes",
+   "descripcion": "SUCURSAL BTC Transf. para Edificio La F",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-09",
+   "tipo": "gasto",
+   "monto": 7190,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "SUCURSAL BTC ARAMCO APOQUINDO-GERTR SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-09",
+   "tipo": "ingreso",
+   "monto": 10000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de Carolina Michelle Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-09",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "FULL PACK LYON Transf. para Carolina Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 3070,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "SUCURSAL BTC ARAMCO APOQUINDO-GERTR SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 15000,
+   "categoria": "Efectivo",
+   "subcategoria": "Giro en efectivo",
+   "descripcion": "SUCURSAL BTC GIRO CAJERO AUTOM. REDBANC CL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 1380,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO LOSMASTE Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 5000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Alejandra val",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 4600,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC ESPIGA DEL SUR SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 12000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC AQUI ROBERTO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 1450,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERPAGO FRITZYFRITZ UOA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC EL NOGAL SPA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 3880,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "gasto",
+   "monto": 2000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "FULL PACK LYON Transf. para Renata Fuenza",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-13",
+   "tipo": "gasto",
+   "monto": 1300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC JHOSMAR SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-13",
+   "tipo": "gasto",
+   "monto": 4600,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-14",
+   "tipo": "gasto",
+   "monto": 17000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Daniela Ortiz",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-14",
+   "tipo": "gasto",
+   "monto": 4080,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON SERVICIOS Y COMERCIAL LAS CONDES CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-15",
+   "tipo": "gasto",
+   "monto": 1536,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC VENDOMATICA 618 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-16",
+   "tipo": "gasto",
+   "monto": 6800,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC LA PALTA AS LAS CONDES CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-16",
+   "tipo": "gasto",
+   "monto": 2250,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 5000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC CHILE ESPANA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 3390,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 4218,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 2850,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO PAULAFRU Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 11500,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 3173,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 2240,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC MATAQUITO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 1490,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 3300,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "FULL PACK LYON Transf. para Gsbriela Oyar",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "ingreso",
+   "monto": 5000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de PATRICIA ANDREA LARA RAMIREZ",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 35922,
+   "categoria": "Vivienda",
+   "subcategoria": "Luz",
+   "descripcion": "FULL PACK LYON Transf. para Enel Chile",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "ingreso",
+   "monto": 6000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de Carolina Michelle Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 10100,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "ingreso",
+   "monto": 40000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de Carolina Michelle Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "gasto",
+   "monto": 22467,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta Líder/CMR (pago vía khipu)",
+   "descripcion": "FULL PACK LYON Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-19",
+   "tipo": "ingreso",
+   "monto": 22500,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de Carolina Michelle Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-20",
+   "tipo": "gasto",
+   "monto": 2700,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON SERVICIOS Y COMERCIAL LAS CONDES CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-20",
+   "tipo": "ingreso",
+   "monto": 100000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-21",
+   "tipo": "gasto",
+   "monto": 3719,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-21",
+   "tipo": "gasto",
+   "monto": 5000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON MT AUT ESTADIO NACIONA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-22",
+   "tipo": "gasto",
+   "monto": 1370,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON TUU JONAS PROVIDENCE VILLARRICA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-22",
+   "tipo": "gasto",
+   "monto": 4790,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON SAN BORJA 122 LOCAL SM SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-22",
+   "tipo": "gasto",
+   "monto": 3800,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO COMERCIA Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-22",
+   "tipo": "gasto",
+   "monto": 4570,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON MINIMARKET NAPOLES SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-22",
+   "tipo": "gasto",
+   "monto": 13800,
+   "categoria": "Distracciones",
+   "subcategoria": "Salidas a comer/Delivery",
+   "descripcion": "FULL PACK LYON RESTAURANT LUNG MEN Y SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-23",
+   "tipo": "gasto",
+   "monto": 6580,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON CRISTIAN ARIEL MORALES CAUTIN CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-23",
+   "tipo": "gasto",
+   "monto": 2600,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON RedGloba JUANA LAURA M Villarrica CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-23",
+   "tipo": "gasto",
+   "monto": 9000,
+   "categoria": "Distracciones",
+   "subcategoria": "Salidas a comer/Delivery",
+   "descripcion": "FULL PACK LYON Transf. para Caralina Ibar",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-23",
+   "tipo": "gasto",
+   "monto": 3300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON COMERCIAL HXH SPA VILLARRICA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 2000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON TUU SOC OJOS DEL CABUR PUCON CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 2190,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO CASAMAR Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "ingreso",
+   "monto": 50000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de Carolina Michelle Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 8000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "FULL PACK LYON Transf. para Luisa calfina",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 1300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON KRIS PUCON CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 4900,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON EMPRESAS DEL LAGO CAUTIN CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 15000,
+   "categoria": "Efectivo",
+   "subcategoria": "Giro en efectivo",
+   "descripcion": "FULL PACK LYON GIRO CAJERO AUTOM. REDBANC CL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 1500,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON MARIA ELENA JARA CARRI CAUTIN CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 3000,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO CHURROLA Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "FULL PACK LYON Transf. para Kati araya",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 5100,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO BOULEVAR Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-26",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "FULL PACK LYON Transf. para Claudia Contr",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-27",
+   "tipo": "gasto",
+   "monto": 6380,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON ESPACIO LACUSTRE CAUTIN CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-27",
+   "tipo": "gasto",
+   "monto": 3000,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO DANIELA Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-27",
+   "tipo": "gasto",
+   "monto": 7500,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "FULL PACK LYON Transf. para Karin",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-27",
+   "tipo": "gasto",
+   "monto": 4000,
+   "categoria": "Distracciones",
+   "subcategoria": "Salidas a comer/Delivery",
+   "descripcion": "FULL PACK LYON TUU FABRICA DE EMPANAD PUCON CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-28",
+   "tipo": "ingreso",
+   "monto": 17170,
+   "categoria": "Ingreso",
+   "subcategoria": "Devolución/Abono",
+   "descripcion": "CASA MATRIZ DEV.PAYU *FLIXB",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-28",
+   "tipo": "gasto",
+   "monto": 1290,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO SOCIEDAD Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-28",
+   "tipo": "gasto",
+   "monto": 1300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON LABODEGUITA VILLARRICA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-28",
+   "tipo": "ingreso",
+   "monto": 4500,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de CLAUDIA ANDREACONTRERAS",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-28",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Efectivo",
+   "subcategoria": "Giro en efectivo",
+   "descripcion": "FULL PACK LYON GIRO CAJERO AUTOM. REDBANC CL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-29",
+   "tipo": "gasto",
+   "monto": 960,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON PUCON PUCON CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-30",
+   "tipo": "gasto",
+   "monto": 12000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Javiera yanez",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-30",
+   "tipo": "gasto",
+   "monto": 4000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Edith morales",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-30",
+   "tipo": "gasto",
+   "monto": 86000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Carolina Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-30",
+   "tipo": "ingreso",
+   "monto": 1618495,
+   "categoria": "Ingreso",
+   "subcategoria": "Sueldo",
+   "descripcion": "SUCURSAL BTC Remuneraciones",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-01-30",
+   "tipo": "gasto",
+   "monto": 14250,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON QUESOS LA GRANJITA VILLARRICA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-30",
+   "tipo": "gasto",
+   "monto": 7000,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERPAGO ETIKETANEGRA VILLARRICA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-30",
+   "tipo": "gasto",
+   "monto": 8298,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON MAICAO VILLARRICA 2 VILLARRICA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-01-30",
+   "tipo": "gasto",
+   "monto": 3820,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON INVERSIONES INMOBILIAR CAUTIN CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-02",
+   "tipo": "gasto",
+   "monto": 4764,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Interés línea de crédito",
+   "descripcion": "SUCURSAL BTC CARGO INTERES LC CTA CTE",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-02",
+   "tipo": "gasto",
+   "monto": 135,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Impuestos bancarios",
+   "descripcion": "SUCURSAL BTC IMPUESTO DL 3475",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-02",
+   "tipo": "gasto",
+   "monto": 4050,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-02",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO EST.CENTRAL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-02",
+   "tipo": "gasto",
+   "monto": 1350,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO MINIMARK Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-02",
+   "tipo": "gasto",
+   "monto": 4000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC TUU ANA IRIS PALMA QUE PUCON CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-03",
+   "tipo": "gasto",
+   "monto": 520000,
+   "categoria": "Vivienda",
+   "subcategoria": "Arriendo",
+   "descripcion": "SUCURSAL BTC Transf. para Susana Vallej",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-03",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC CHILE ESPANA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-04",
+   "tipo": "gasto",
+   "monto": 2800,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC TUU EL NEUQUINO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-04",
+   "tipo": "gasto",
+   "monto": 11300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HELADOS MO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 1990,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Sara Rigollet",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 9990,
+   "categoria": "Comunicación",
+   "subcategoria": "Internet",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 13880,
+   "categoria": "Comunicación",
+   "subcategoria": "Celular",
+   "descripcion": "SUCURSAL BTC PAGO WOM Movil",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 14550,
+   "categoria": "Vivienda",
+   "subcategoria": "Gas",
+   "descripcion": "SUCURSAL BTC PAGO Abastible Medidor - Bolet",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 9540,
+   "categoria": "Vivienda",
+   "subcategoria": "Agua",
+   "descripcion": "SUCURSAL BTC PAGO Aguas Andinas",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 14562,
+   "categoria": "Vivienda",
+   "subcategoria": "Luz",
+   "descripcion": "SUCURSAL BTC PAGO Enel",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 31890,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta CMR (pago)",
+   "descripcion": "SUCURSAL BTC Transf para Pago Tarjeta CMR",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 2370,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 20904,
+   "categoria": "Salud",
+   "subcategoria": "Seguros",
+   "descripcion": "SUCURSAL BTC MP SEGUROBICEVIDA Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "gasto",
+   "monto": 1091,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-06",
+   "tipo": "gasto",
+   "monto": 70219,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta Líder/CMR (pago vía khipu)",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-06",
+   "tipo": "gasto",
+   "monto": 88081,
+   "categoria": "Vivienda",
+   "subcategoria": "Gastos comunes",
+   "descripcion": "SUCURSAL BTC Transf. para Edificio La F",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-06",
+   "tipo": "gasto",
+   "monto": 3180,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "SUCURSAL BTC ARAMCO APOQUINDO-GERTR SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-06",
+   "tipo": "gasto",
+   "monto": 3840,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-09",
+   "tipo": "gasto",
+   "monto": 1450,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-09",
+   "tipo": "gasto",
+   "monto": 3190,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-09",
+   "tipo": "gasto",
+   "monto": 6499,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC MAICAO PORTAL NUNOA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-09",
+   "tipo": "gasto",
+   "monto": 1250,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-09",
+   "tipo": "gasto",
+   "monto": 19000,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-09",
+   "tipo": "gasto",
+   "monto": 30000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO SANTIAGO LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-09",
+   "tipo": "gasto",
+   "monto": 59287,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-10",
+   "tipo": "gasto",
+   "monto": 3180,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HAULMER STOP MARKET SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-10",
+   "tipo": "gasto",
+   "monto": 420,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-10",
+   "tipo": "gasto",
+   "monto": 13000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC PANDEMIA TATTOO 42 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-11",
+   "tipo": "gasto",
+   "monto": 2500,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO DONDEPAN Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-11",
+   "tipo": "gasto",
+   "monto": 2380,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-11",
+   "tipo": "gasto",
+   "monto": 4490,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-11",
+   "tipo": "ingreso",
+   "monto": 10000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de LEON MALGUE VALERIA DE LOS AN",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-12",
+   "tipo": "gasto",
+   "monto": 3000,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO DONDEPAN Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-12",
+   "tipo": "gasto",
+   "monto": 18988,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta Líder/CMR (pago vía khipu)",
+   "descripcion": "FULL PACK LYON Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-12",
+   "tipo": "ingreso",
+   "monto": 18500,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de Carolina Michelle Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-13",
+   "tipo": "gasto",
+   "monto": 6100,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC HENDAYA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-13",
+   "tipo": "gasto",
+   "monto": 2990,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-13",
+   "tipo": "gasto",
+   "monto": 1390,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "SUCURSAL BTC ARAMCO APOQUINDO-GERTR SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-13",
+   "tipo": "gasto",
+   "monto": 3752,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC C. VERDE APOQUINDO3539 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-16",
+   "tipo": "gasto",
+   "monto": 5300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-16",
+   "tipo": "gasto",
+   "monto": 2100,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC ALMACEN CONGO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-16",
+   "tipo": "gasto",
+   "monto": 380000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Victor Llanos",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-17",
+   "tipo": "gasto",
+   "monto": 5000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC CHILE ESPANA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-18",
+   "tipo": "gasto",
+   "monto": 700,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC VERDULERIA MCCOOL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-18",
+   "tipo": "gasto",
+   "monto": 5300,
+   "categoria": "Transporte",
+   "subcategoria": "Transporte público/PRT",
+   "descripcion": "FULL PACK LYON PRT NUNOA 2 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-18",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "FULL PACK LYON COPEC ZERVO LAS CONDES CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-18",
+   "tipo": "gasto",
+   "monto": 2900,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON ALMACEN DON ELIAS SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-18",
+   "tipo": "gasto",
+   "monto": 2900,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON LA CASA DEL PERNO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-18",
+   "tipo": "gasto",
+   "monto": 8000,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO COLOMBA Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-18",
+   "tipo": "ingreso",
+   "monto": 60000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-19",
+   "tipo": "gasto",
+   "monto": 3790,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON ALMACEN CONGO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-19",
+   "tipo": "gasto",
+   "monto": 9700,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON LA ESTRELLA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-20",
+   "tipo": "ingreso",
+   "monto": 2681711,
+   "categoria": "Ingreso",
+   "subcategoria": "Pago de clientes (Bigbuda)",
+   "descripcion": "SUCURSAL BTC Pago Proveedores",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-20",
+   "tipo": "gasto",
+   "monto": 2760,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON MACUL 2 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-20",
+   "tipo": "ingreso",
+   "monto": 120000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "gasto",
+   "monto": 9000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Carolina Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "gasto",
+   "monto": 60000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Margarita guz",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "gasto",
+   "monto": 2190,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON PANADERIA ORIENTE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "gasto",
+   "monto": 10600,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON CHANG LE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON COMERCIALIZADORA DE FR CORDILLERA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "gasto",
+   "monto": 2300,
+   "categoria": "Distracciones",
+   "subcategoria": "Salidas a comer/Delivery",
+   "descripcion": "FULL PACK LYON BOTILLERIA JR SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "gasto",
+   "monto": 30000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "gasto",
+   "monto": 5999,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "gasto",
+   "monto": 212663,
+   "categoria": "Deudas",
+   "subcategoria": "Crédito Banco de Chile",
+   "descripcion": "PAP CENTINELA CREDITO S/PAC CENTRAL 0",
+   "banco": "Banco de Chile",
+   "cuenta": "Cta Vista 23324277"
+  },
+  {
+   "fecha": "2026-02-25",
+   "tipo": "gasto",
+   "monto": 36000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Carolina Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-27",
+   "tipo": "gasto",
+   "monto": 9000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "CASA MATRIZ Atelier 306",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-27",
+   "tipo": "gasto",
+   "monto": 3000,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO LAPICADE Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-02-27",
+   "tipo": "gasto",
+   "monto": 2040,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO PRODUCTO Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 95,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Impuestos bancarios",
+   "descripcion": "SUCURSAL BTC IMPUESTO DL 3475",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 961,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Interés línea de crédito",
+   "descripcion": "SUCURSAL BTC CARGO INTERES LC CTA CTE",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "ingreso",
+   "monto": 1,
+   "categoria": "Ingreso",
+   "subcategoria": "Retiro/Sueldo Bigbuda",
+   "descripcion": "SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 14000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Rene Munoz Qu",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 9430,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC UNIMARC I. C. PINTO I SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 4916,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 4980,
+   "categoria": "Distracciones",
+   "subcategoria": "Salidas a comer/Delivery",
+   "descripcion": "SUCURSAL BTC BOTILLERIA LA REINA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 2250,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 30000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 10500,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "SUCURSAL BTC COPEC 60069 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "gasto",
+   "monto": 4000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC INVERSIONES BELINDA MA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-03",
+   "tipo": "gasto",
+   "monto": 4107,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-04",
+   "tipo": "ingreso",
+   "monto": 214286,
+   "categoria": "Ingreso",
+   "subcategoria": "Retiro/Sueldo Bigbuda",
+   "descripcion": "SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-04",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "SUCURSAL BTC COPEC ZERVO LAS CONDES CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-05",
+   "tipo": "gasto",
+   "monto": 20966,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MP QUEPLAN Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-05",
+   "tipo": "gasto",
+   "monto": 40866,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-06",
+   "tipo": "gasto",
+   "monto": 13510,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "FULL PACK LYON HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-06",
+   "tipo": "gasto",
+   "monto": 209495,
+   "categoria": "Deudas",
+   "subcategoria": "Crédito Banco de Chile",
+   "descripcion": "PAGO PRESTAMO INTERNET 0",
+   "banco": "Banco de Chile",
+   "cuenta": "Cta Vista 23324277"
+  },
+  {
+   "fecha": "2026-03-09",
+   "tipo": "gasto",
+   "monto": 1700,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON 3909 - POINT 24H SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-09",
+   "tipo": "gasto",
+   "monto": 5000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON HOSPITALES SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-09",
+   "tipo": "gasto",
+   "monto": 2150,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON RedGloba EMPORIO DEL M SANJOSEDEMAIP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-09",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "FULL PACK LYON COPEC 60069 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-09",
+   "tipo": "gasto",
+   "monto": 4000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON COMERCIAL MULTIDETERGE SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-10",
+   "tipo": "gasto",
+   "monto": 560000,
+   "categoria": "Vivienda",
+   "subcategoria": "Arriendo",
+   "descripcion": "SUCURSAL BTC Transf. para Susana Vallej",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-12",
+   "tipo": "gasto",
+   "monto": 4067,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-12",
+   "tipo": "gasto",
+   "monto": 1664,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-12",
+   "tipo": "gasto",
+   "monto": 3000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC INVERSIONES EL OLIVO S SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-12",
+   "tipo": "gasto",
+   "monto": 3800,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO COMERCIA Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-12",
+   "tipo": "gasto",
+   "monto": 5026,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-12",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-13",
+   "tipo": "gasto",
+   "monto": 6700,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-13",
+   "tipo": "ingreso",
+   "monto": 2201,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de 0HRS TEF C LOS ANDES CRED Y P",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-16",
+   "tipo": "gasto",
+   "monto": 23700,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-16",
+   "tipo": "gasto",
+   "monto": 700,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC ESO Y PATAGUA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-16",
+   "tipo": "gasto",
+   "monto": 6900,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SumUp Wenos Pal Huev Penalolen CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-16",
+   "tipo": "gasto",
+   "monto": 19500,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-16",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-16",
+   "tipo": "gasto",
+   "monto": 9990,
+   "categoria": "Comunicación",
+   "subcategoria": "Internet",
+   "descripcion": "FULL PACK LYON Transf. para khipu CLBS D",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-16",
+   "tipo": "ingreso",
+   "monto": 20000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-16",
+   "tipo": "gasto",
+   "monto": 2390,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON PANADERIA ORIENTE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-19",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Sara Rigollet",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-19",
+   "tipo": "gasto",
+   "monto": 12000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-19",
+   "tipo": "gasto",
+   "monto": 193563,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta Líder/CMR (pago vía khipu)",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS D",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-19",
+   "tipo": "gasto",
+   "monto": 36000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Carolina Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-19",
+   "tipo": "gasto",
+   "monto": 10200,
+   "categoria": "Vivienda",
+   "subcategoria": "Gas",
+   "descripcion": "SUCURSAL BTC PAGO Abastible Medidor - Bolet",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-19",
+   "tipo": "gasto",
+   "monto": 9080,
+   "categoria": "Vivienda",
+   "subcategoria": "Agua",
+   "descripcion": "SUCURSAL BTC PAGO Aguas Andinas",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-19",
+   "tipo": "gasto",
+   "monto": 12959,
+   "categoria": "Vivienda",
+   "subcategoria": "Luz",
+   "descripcion": "SUCURSAL BTC PAGO Enel",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-19",
+   "tipo": "gasto",
+   "monto": 88647,
+   "categoria": "Vivienda",
+   "subcategoria": "Gastos comunes",
+   "descripcion": "SUCURSAL BTC Transf. para Edificio La F",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-20",
+   "tipo": "gasto",
+   "monto": 8025,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO LOSMASTE Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-20",
+   "tipo": "gasto",
+   "monto": 6860,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "SUCURSAL BTC ARAMCO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-20",
+   "tipo": "gasto",
+   "monto": 1500,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO FLORES Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-20",
+   "tipo": "gasto",
+   "monto": 29343,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-23",
+   "tipo": "gasto",
+   "monto": 8797,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-23",
+   "tipo": "gasto",
+   "monto": 1400,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SumUp MULTISERVICIOS Macul CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-23",
+   "tipo": "gasto",
+   "monto": 60592,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-23",
+   "tipo": "gasto",
+   "monto": 7550,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-26",
+   "tipo": "gasto",
+   "monto": 6290,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC MC DONALDS SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-27",
+   "tipo": "gasto",
+   "monto": 34876,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC MUNICIPALIDAD SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-27",
+   "tipo": "gasto",
+   "monto": 3590,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC VERDULERIA MCCOOL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-27",
+   "tipo": "gasto",
+   "monto": 3454,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC PANIFICIO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-27",
+   "tipo": "gasto",
+   "monto": 2416,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SB 617 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-30",
+   "tipo": "gasto",
+   "monto": 10900,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC CHANG LE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-30",
+   "tipo": "gasto",
+   "monto": 16841,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-30",
+   "tipo": "gasto",
+   "monto": 3980,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-30",
+   "tipo": "gasto",
+   "monto": 5000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC CHILE ESPANA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-30",
+   "tipo": "gasto",
+   "monto": 4700,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC DON AQUILES SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-30",
+   "tipo": "gasto",
+   "monto": 16000,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-30",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Sylvia Avila",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-30",
+   "tipo": "gasto",
+   "monto": 30000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-30",
+   "tipo": "ingreso",
+   "monto": 40000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-03-31",
+   "tipo": "gasto",
+   "monto": 16000,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "SUCURSAL BTC ARAMCO NUNOA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-03-31",
+   "tipo": "gasto",
+   "monto": 1205,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-01",
+   "tipo": "gasto",
+   "monto": 4151,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Interés línea de crédito",
+   "descripcion": "SUCURSAL BTC CARGO INTERES LC CTA CTE",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-01",
+   "tipo": "gasto",
+   "monto": 101,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Impuestos bancarios",
+   "descripcion": "SUCURSAL BTC IMPUESTO DL 3475",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-01",
+   "tipo": "gasto",
+   "monto": 15000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-02",
+   "tipo": "gasto",
+   "monto": 38025,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-02",
+   "tipo": "gasto",
+   "monto": 3000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Franklin Ilab",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-02",
+   "tipo": "ingreso",
+   "monto": 15000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-02",
+   "tipo": "gasto",
+   "monto": 9702,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "FULL PACK LYON COPEC APP SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 19755,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 14406,
+   "categoria": "Vivienda",
+   "subcategoria": "Luz",
+   "descripcion": "SUCURSAL BTC PAGO Enel",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 14400,
+   "categoria": "Vivienda",
+   "subcategoria": "Gas",
+   "descripcion": "SUCURSAL BTC PAGO Abastible Medidor - Bolet",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 11450,
+   "categoria": "Vivienda",
+   "subcategoria": "Agua",
+   "descripcion": "SUCURSAL BTC PAGO Aguas Andinas",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 96019,
+   "categoria": "Vivienda",
+   "subcategoria": "Gastos comunes",
+   "descripcion": "SUCURSAL BTC Transf. para Edificio La F",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 560000,
+   "categoria": "Vivienda",
+   "subcategoria": "Arriendo",
+   "descripcion": "SUCURSAL BTC Transf. para Susana Vallej",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 20981,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MP QUEPLAN Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "ingreso",
+   "monto": 1000000,
+   "categoria": "Ingreso",
+   "subcategoria": "Retiro/Sueldo Bigbuda",
+   "descripcion": "SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 5726,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 2990,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC INVERSIONES FARMACEU SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 7990,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC RedGloba MI CIELO TOZC Quqoa CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "gasto",
+   "monto": 15000,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO CORPAQUA Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-07",
+   "tipo": "gasto",
+   "monto": 9990,
+   "categoria": "Comunicación",
+   "subcategoria": "Internet",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-07",
+   "tipo": "gasto",
+   "monto": 19250,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC ELKIKA LTDA. SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-07",
+   "tipo": "gasto",
+   "monto": 84500,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO CORPORAC Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-07",
+   "tipo": "gasto",
+   "monto": 119105,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta Líder/CMR (pago vía khipu)",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-08",
+   "tipo": "gasto",
+   "monto": 3200,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC INVERSIONES EL OLIVO S SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-08",
+   "tipo": "gasto",
+   "monto": 209929,
+   "categoria": "Deudas",
+   "subcategoria": "Crédito Banco de Chile",
+   "descripcion": "PAP CENTINELA CREDITO S/PAC CENTRAL 0",
+   "banco": "Banco de Chile",
+   "cuenta": "Cta Vista 23324277"
+  },
+  {
+   "fecha": "2026-04-09",
+   "tipo": "gasto",
+   "monto": 2906,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC ACHOLADO MARKET SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-10",
+   "tipo": "gasto",
+   "monto": 4100,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-10",
+   "tipo": "gasto",
+   "monto": 3200,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO HERNANDE Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-10",
+   "tipo": "gasto",
+   "monto": 12350,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO LOSMASTE Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-13",
+   "tipo": "gasto",
+   "monto": 19500,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-13",
+   "tipo": "gasto",
+   "monto": 6410,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-13",
+   "tipo": "gasto",
+   "monto": 30000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "FULL PACK LYON Transf. para Diego buegosb",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-13",
+   "tipo": "ingreso",
+   "monto": 30000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-13",
+   "tipo": "gasto",
+   "monto": 19500,
+   "categoria": "Distracciones",
+   "subcategoria": "Salidas a comer/Delivery",
+   "descripcion": "FULL PACK LYON MERCADOPAGO CARLABAR Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-13",
+   "tipo": "ingreso",
+   "monto": 10000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-14",
+   "tipo": "gasto",
+   "monto": 4019,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC AHUM L282 PROVIDENCI 2 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-16",
+   "tipo": "gasto",
+   "monto": 223545,
+   "categoria": "Deudas",
+   "subcategoria": "Línea de crédito (pago)",
+   "descripcion": "SUCURSAL BTC PAGO DE LINEA DE CREDITO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-16",
+   "tipo": "gasto",
+   "monto": 36000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "FULL PACK LYON Transf. para Carolina Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-17",
+   "tipo": "gasto",
+   "monto": 1297,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SumUp IMPORTACIONES Nunoa CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-17",
+   "tipo": "gasto",
+   "monto": 2700,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC COMERCIAL ELISEO SPA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-17",
+   "tipo": "gasto",
+   "monto": 5570,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "gasto",
+   "monto": 3390,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "gasto",
+   "monto": 6729,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "gasto",
+   "monto": 33550,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC GOLFO DI NAPOLI SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "gasto",
+   "monto": 4000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Lizette rozas",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "gasto",
+   "monto": 7500,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SumUp Wenos Pal Huev Penalolen CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "gasto",
+   "monto": 6000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Nancy catalan",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "gasto",
+   "monto": 30000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "ingreso",
+   "monto": 20000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "gasto",
+   "monto": 15048,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "FULL PACK LYON COPEC APP SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-22",
+   "tipo": "gasto",
+   "monto": 1000,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC ALMACEN CONGO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-23",
+   "tipo": "gasto",
+   "monto": 710,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-23",
+   "tipo": "gasto",
+   "monto": 6900,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-23",
+   "tipo": "gasto",
+   "monto": 15000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON COMBUSTIBLES EL NOGAL NUNOA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-23",
+   "tipo": "gasto",
+   "monto": 5570,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-24",
+   "tipo": "gasto",
+   "monto": 3000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Patricia sala",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-24",
+   "tipo": "gasto",
+   "monto": 3340,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-27",
+   "tipo": "gasto",
+   "monto": 6000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Nancy catalan",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-27",
+   "tipo": "gasto",
+   "monto": 30000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-28",
+   "tipo": "gasto",
+   "monto": 5100,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC LA TIENDITA VERDE SANTIAG 2026-04-27",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-28",
+   "tipo": "gasto",
+   "monto": 3899,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAG 2026-04-",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-28",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DE FR CORDILL 2026-",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-28",
+   "tipo": "gasto",
+   "monto": 2350,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC L.V.O. SANTIAG 2026-04-27",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-28",
+   "tipo": "gasto",
+   "monto": 1527,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC ACHOLADO MARKET SANTIAG 2026-04-27",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-28",
+   "tipo": "gasto",
+   "monto": 6770,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC MC DONALDS SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-28",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO PROVIDENCIA LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-29",
+   "tipo": "gasto",
+   "monto": 8477,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-29",
+   "tipo": "gasto",
+   "monto": 4500,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC LA TIENDITA VERDE SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-04-29",
+   "tipo": "gasto",
+   "monto": 9838,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "FULL PACK LYON COPEC APP SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-04-30",
+   "tipo": "gasto",
+   "monto": 4390,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-04",
+   "tipo": "gasto",
+   "monto": 4973,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Interés línea de crédito",
+   "descripcion": "SUCURSAL BTC CARGO INTERES LC CTA CTE",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-04",
+   "tipo": "gasto",
+   "monto": 111,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Impuestos bancarios",
+   "descripcion": "SUCURSAL BTC IMPUESTO DL 3475",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-04",
+   "tipo": "gasto",
+   "monto": 47,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC CARGO INTSOBREGIRO NO PACTADO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-04",
+   "tipo": "gasto",
+   "monto": 7700,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-04",
+   "tipo": "gasto",
+   "monto": 4687,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-04",
+   "tipo": "gasto",
+   "monto": 1800,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO HERNANDE Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-04",
+   "tipo": "gasto",
+   "monto": 10300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC LA ESTRELLA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-04",
+   "tipo": "gasto",
+   "monto": 16300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC INVERSIONES VENEZIA SP SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-05",
+   "tipo": "gasto",
+   "monto": 1000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Leonardo Vida",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "gasto",
+   "monto": 95813,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MP GC-EDIFITO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "gasto",
+   "monto": 9990,
+   "categoria": "Comunicación",
+   "subcategoria": "Internet",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "gasto",
+   "monto": 18371,
+   "categoria": "Vivienda",
+   "subcategoria": "Luz",
+   "descripcion": "SUCURSAL BTC PAGO Enel",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "gasto",
+   "monto": 16990,
+   "categoria": "Comunicación",
+   "subcategoria": "Celular",
+   "descripcion": "SUCURSAL BTC PAGO WOM Movil",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "gasto",
+   "monto": 19100,
+   "categoria": "Vivienda",
+   "subcategoria": "Gas",
+   "descripcion": "SUCURSAL BTC PAGO Abastible Medidor - Bolet",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "gasto",
+   "monto": 14290,
+   "categoria": "Vivienda",
+   "subcategoria": "Agua",
+   "descripcion": "SUCURSAL BTC PAGO Aguas Andinas",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "gasto",
+   "monto": 560000,
+   "categoria": "Vivienda",
+   "subcategoria": "Arriendo",
+   "descripcion": "SUCURSAL BTC Transf. para Susana Vallej",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "gasto",
+   "monto": 21162,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MP QUEPLAN Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "ingreso",
+   "monto": 1000000,
+   "categoria": "Ingreso",
+   "subcategoria": "Retiro/Sueldo Bigbuda",
+   "descripcion": "SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-07",
+   "tipo": "gasto",
+   "monto": 8000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Margarita guz",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-08",
+   "tipo": "gasto",
+   "monto": 2000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-08",
+   "tipo": "gasto",
+   "monto": 14246,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-08",
+   "tipo": "gasto",
+   "monto": 40000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-08",
+   "tipo": "gasto",
+   "monto": 7832,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-08",
+   "tipo": "gasto",
+   "monto": 130000,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta Líder/CMR (pago vía khipu)",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-08",
+   "tipo": "gasto",
+   "monto": 7420,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-08",
+   "tipo": "gasto",
+   "monto": 33129,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO MERCADOL Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-08",
+   "tipo": "gasto",
+   "monto": 209888,
+   "categoria": "Deudas",
+   "subcategoria": "Crédito Banco de Chile",
+   "descripcion": "PAP CENTINELA CREDITO S/PAC CENTRAL 0",
+   "banco": "Banco de Chile",
+   "cuenta": "Cta Vista 23324277"
+  },
+  {
+   "fecha": "2026-05-11",
+   "tipo": "gasto",
+   "monto": 1390,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-11",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-11",
+   "tipo": "gasto",
+   "monto": 2400,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SumUp MCCOOL Macul CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-11",
+   "tipo": "gasto",
+   "monto": 2713,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC PANIFICIO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-12",
+   "tipo": "gasto",
+   "monto": 55400,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-14",
+   "tipo": "gasto",
+   "monto": 8182,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC CV 961 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-15",
+   "tipo": "gasto",
+   "monto": 17200,
+   "categoria": "Distracciones",
+   "subcategoria": "Salidas a comer/Delivery",
+   "descripcion": "SUCURSAL BTC RESTAURANT LUNG MEN Y SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-18",
+   "tipo": "gasto",
+   "monto": 39011,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC JUMBO NUNOA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-18",
+   "tipo": "gasto",
+   "monto": 1990,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC TB PORTAL NUNOA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-18",
+   "tipo": "gasto",
+   "monto": 13640,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC INDIGO SPA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-18",
+   "tipo": "gasto",
+   "monto": 12500,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC POOL DE LELAS SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-19",
+   "tipo": "gasto",
+   "monto": 1800,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC REPUBLIC PARKING NUNOA CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-19",
+   "tipo": "gasto",
+   "monto": 4097,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC DAVILA NUNOA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-20",
+   "tipo": "gasto",
+   "monto": 4400,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC ALMACEN CONGO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-20",
+   "tipo": "gasto",
+   "monto": 6680,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC EL SURENO SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-20",
+   "tipo": "gasto",
+   "monto": 5570,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-22",
+   "tipo": "gasto",
+   "monto": 6558,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-26",
+   "tipo": "gasto",
+   "monto": 27495,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-27",
+   "tipo": "ingreso",
+   "monto": 5570,
+   "categoria": "Ingreso",
+   "subcategoria": "Devolución/Reembolso",
+   "descripcion": "CASA MATRIZ DEV.ACHS SALUD",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-27",
+   "tipo": "gasto",
+   "monto": 25000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Juan Pablo",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-29",
+   "tipo": "gasto",
+   "monto": 5490,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO FARMAINT Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-05-29",
+   "tipo": "gasto",
+   "monto": 22480,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO PAPAJOHN Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "gasto",
+   "monto": 120,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Impuestos bancarios",
+   "descripcion": "SUCURSAL BTC IMPUESTO DL 3475",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "gasto",
+   "monto": 6019,
+   "categoria": "Comisiones e intereses",
+   "subcategoria": "Interés línea de crédito",
+   "descripcion": "SUCURSAL BTC CARGO INTERES LC CTA CTE",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "gasto",
+   "monto": 7,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC CARGO INTSOBREGIRO NO PACTADO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "gasto",
+   "monto": 450,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC RINCONES DEL CHOAPA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "gasto",
+   "monto": 2190,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SumUp S. M. MARKET Nunoa CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "gasto",
+   "monto": 3000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SORPRESAS CHARBEL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "gasto",
+   "monto": 2400,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC MACUL 2 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "gasto",
+   "monto": 10033,
+   "categoria": "Transporte",
+   "subcategoria": "Bencina",
+   "descripcion": "FULL PACK LYON COPEC APP SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "ingreso",
+   "monto": 15000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "ingreso",
+   "monto": 15000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-02",
+   "tipo": "gasto",
+   "monto": 2849,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-02",
+   "tipo": "gasto",
+   "monto": 23770,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-02",
+   "tipo": "gasto",
+   "monto": 5570,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-03",
+   "tipo": "gasto",
+   "monto": 500000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Margarita guz",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-03",
+   "tipo": "gasto",
+   "monto": 479990,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC Compra Falabella.com D P . CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-03",
+   "tipo": "ingreso",
+   "monto": 500000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-04",
+   "tipo": "gasto",
+   "monto": 80000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Emma belandri",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "gasto",
+   "monto": 3370,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC VERDULERIA MCCOOL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "gasto",
+   "monto": 15990,
+   "categoria": "Comunicación",
+   "subcategoria": "Celular",
+   "descripcion": "SUCURSAL BTC PAGO WOM Movil",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "gasto",
+   "monto": 46564,
+   "categoria": "Vivienda",
+   "subcategoria": "Luz",
+   "descripcion": "SUCURSAL BTC PAGO Enel",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "gasto",
+   "monto": 29350,
+   "categoria": "Vivienda",
+   "subcategoria": "Gas",
+   "descripcion": "SUCURSAL BTC PAGO Abastible Medidor - Bolet",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "gasto",
+   "monto": 15970,
+   "categoria": "Vivienda",
+   "subcategoria": "Agua",
+   "descripcion": "SUCURSAL BTC PAGO Aguas Andinas",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "gasto",
+   "monto": 85821,
+   "categoria": "Vivienda",
+   "subcategoria": "Gastos comunes",
+   "descripcion": "SUCURSAL BTC Transf. para Edificio La F",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "gasto",
+   "monto": 560000,
+   "categoria": "Vivienda",
+   "subcategoria": "Arriendo",
+   "descripcion": "SUCURSAL BTC Transf. para Susana Vallej",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "gasto",
+   "monto": 21421,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MP QUEPLAN Las Condes CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "ingreso",
+   "monto": 1000000,
+   "categoria": "Ingreso",
+   "subcategoria": "Retiro/Sueldo Bigbuda",
+   "descripcion": "SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-08",
+   "tipo": "gasto",
+   "monto": 31033,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-08",
+   "tipo": "gasto",
+   "monto": 100000,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta Líder/CMR (pago vía khipu)",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-08",
+   "tipo": "gasto",
+   "monto": 20000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-08",
+   "tipo": "gasto",
+   "monto": 3258,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC REAL-DEBRID LEVALLOIS-PER FRA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-08",
+   "tipo": "gasto",
+   "monto": 210242,
+   "categoria": "Deudas",
+   "subcategoria": "Crédito Banco de Chile",
+   "descripcion": "PAP CENTINELA CREDITO S/PAC CENTRAL 0",
+   "banco": "Banco de Chile",
+   "cuenta": "Cta Vista 23324277"
+  },
+  {
+   "fecha": "2026-06-09",
+   "tipo": "gasto",
+   "monto": 5570,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-09",
+   "tipo": "gasto",
+   "monto": 9990,
+   "categoria": "Comunicación",
+   "subcategoria": "Internet",
+   "descripcion": "SUCURSAL BTC Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-09",
+   "tipo": "gasto",
+   "monto": 2100,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO HERNANDE Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-11",
+   "tipo": "gasto",
+   "monto": 7010,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-12",
+   "tipo": "gasto",
+   "monto": 10300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC LA ESTRELLA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-12",
+   "tipo": "gasto",
+   "monto": 5570,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-15",
+   "tipo": "ingreso",
+   "monto": 5570,
+   "categoria": "Ingreso",
+   "subcategoria": "Devolución/Reembolso",
+   "descripcion": "CASA MATRIZ DEV.ACHS SALUD",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-15",
+   "tipo": "gasto",
+   "monto": 3900,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-16",
+   "tipo": "gasto",
+   "monto": 3990,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-16",
+   "tipo": "ingreso",
+   "monto": 35000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de UNDURRAGA JARA MARIA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-17",
+   "tipo": "gasto",
+   "monto": 5570,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-17",
+   "tipo": "gasto",
+   "monto": 51287,
+   "categoria": "Distracciones",
+   "subcategoria": "Viajes",
+   "descripcion": "FULL PACK LYON AIRBNB HM444ES4TY LONDON GBR",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-17",
+   "tipo": "ingreso",
+   "monto": 25000,
+   "categoria": "Ingreso",
+   "subcategoria": "Transferencia recibida",
+   "descripcion": "FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-18",
+   "tipo": "gasto",
+   "monto": 2600,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "SUCURSAL BTC MERCADOPAGO HERNANDE Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-18",
+   "tipo": "gasto",
+   "monto": 30000,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC BANCO DEL ESTADO MACUL LP",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-18",
+   "tipo": "gasto",
+   "monto": 4580,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC ESPIGA DEL SUR SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-18",
+   "tipo": "gasto",
+   "monto": 1300,
+   "categoria": "Salud",
+   "subcategoria": "Farmacia/Medicamentos",
+   "descripcion": "SUCURSAL BTC FARMACIA SANTA SOFIA S SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-18",
+   "tipo": "gasto",
+   "monto": 5608,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta Líder/CMR (pago vía khipu)",
+   "descripcion": "FULL PACK LYON Transf. para khipu CLBS A",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-18",
+   "tipo": "gasto",
+   "monto": 29370,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-18",
+   "tipo": "gasto",
+   "monto": 139281,
+   "categoria": "Deudas",
+   "subcategoria": "Tarjeta Líder/CMR (pago vía khipu)",
+   "descripcion": "FULL PACK LYON Transf. para Khipu CL E",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-19",
+   "tipo": "gasto",
+   "monto": 2100,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-19",
+   "tipo": "gasto",
+   "monto": 16300,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-19",
+   "tipo": "gasto",
+   "monto": 1690,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-19",
+   "tipo": "gasto",
+   "monto": 45813,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO TREKASHO Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-22",
+   "tipo": "gasto",
+   "monto": 12200,
+   "categoria": "Distracciones",
+   "subcategoria": "Salidas a comer/Delivery",
+   "descripcion": "SUCURSAL BTC BOTILLERIA EL CHOLO EL QUISCO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-22",
+   "tipo": "gasto",
+   "monto": 2900,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SumUp Costanera Expr El quisco CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-22",
+   "tipo": "gasto",
+   "monto": 45614,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC SCHNYDER Y FLORSHEIM L MACUL CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-22",
+   "tipo": "gasto",
+   "monto": 18606,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-22",
+   "tipo": "gasto",
+   "monto": 12409,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Unired",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-24",
+   "tipo": "gasto",
+   "monto": 2200,
+   "categoria": "Compras varias",
+   "subcategoria": "Compras varias (MercadoPago)",
+   "descripcion": "FULL PACK LYON MERCADOPAGO HERNANDE Las Condes",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-24",
+   "tipo": "gasto",
+   "monto": 7198,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON DONA CARNE MACUL 1 SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-25",
+   "tipo": "gasto",
+   "monto": 8120,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Comercial cas",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-25",
+   "tipo": "ingreso",
+   "monto": 5570,
+   "categoria": "Ingreso",
+   "subcategoria": "Devolución/Reembolso",
+   "descripcion": "CASA MATRIZ DEV.ACHS SALUD",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-26",
+   "tipo": "gasto",
+   "monto": 36000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Carolina Vald",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-30",
+   "tipo": "gasto",
+   "monto": 5570,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC WEBPAY",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-30",
+   "tipo": "gasto",
+   "monto": 44560,
+   "categoria": "Alimentación",
+   "subcategoria": "Supermercado",
+   "descripcion": "SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-30",
+   "tipo": "gasto",
+   "monto": 9500,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "SUCURSAL BTC EK GROUP SPA SANTIAGO CHL",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-30",
+   "tipo": "gasto",
+   "monto": 55000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Pablo andres",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-30",
+   "tipo": "gasto",
+   "monto": 10500,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Gabriela oyar",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-30",
+   "tipo": "gasto",
+   "monto": 10000,
+   "categoria": "Transferencias",
+   "subcategoria": "Transferencia a terceros",
+   "descripcion": "SUCURSAL BTC Transf. para Sylvia Avila",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Corriente"
+  },
+  {
+   "fecha": "2026-06-30",
+   "tipo": "gasto",
+   "monto": 3234,
+   "categoria": "Compras varias",
+   "subcategoria": "Otros",
+   "descripcion": "FULL PACK LYON REAL DEBRID LEVALLOIS-PER FRA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-30",
+   "tipo": "gasto",
+   "monto": 2250,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON COMERCIALIZADORA DAVID SANTIAGO",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  },
+  {
+   "fecha": "2026-06-30",
+   "tipo": "gasto",
+   "monto": 19500,
+   "categoria": "Alimentación",
+   "subcategoria": "Almacén/Feria",
+   "descripcion": "FULL PACK LYON COMERCIALIZADORA DE FR CORDILLERA",
+   "banco": "Banco Falabella",
+   "cuenta": "Cta Vista"
+  }
+ ],
+ "movimientosAhorro": [
+  {
+   "fecha": "2026-01-05",
+   "tipo": "deposito",
+   "monto": 30000,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "CASA MATRIZ PAC Ahorro"
+  },
+  {
+   "fecha": "2026-02-05",
+   "tipo": "deposito",
+   "monto": 30000,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "CASA MATRIZ PAC Ahorro"
+  },
+  {
+   "fecha": "2026-02-25",
+   "tipo": "deposito",
+   "monto": 650000,
+   "cuenta": "Fintual",
+   "descripcion": "SUCURSAL BTC Transf. para Fintual AGF"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "deposito",
+   "monto": 1000000,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "TRASPASO A:BanChile FFMM INTERNET 0"
+  },
+  {
+   "fecha": "2026-03-02",
+   "tipo": "deposito",
+   "monto": 500000,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "TRASPASO A:BanChile FFMM INTERNET"
+  },
+  {
+   "fecha": "2026-03-05",
+   "tipo": "deposito",
+   "monto": 30000,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "CASA MATRIZ PAC Ahorro"
+  },
+  {
+   "fecha": "2026-03-09",
+   "tipo": "retiro",
+   "monto": 250003,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "PAGO:INVERSIONES 0965712208 CENTRAL"
+  },
+  {
+   "fecha": "2026-03-10",
+   "tipo": "retiro",
+   "monto": 300001,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "PAGO:INVERSIONES 0965712208 CENTRAL 0"
+  },
+  {
+   "fecha": "2026-03-24",
+   "tipo": "deposito",
+   "monto": 250000,
+   "cuenta": "Fintual",
+   "descripcion": "SUCURSAL BTC Transf. para Fintual AGF"
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "deposito",
+   "monto": 30000,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "CASA MATRIZ PAC Ahorro"
+  },
+  {
+   "fecha": "2026-04-08",
+   "tipo": "retiro",
+   "monto": 250000,
+   "cuenta": "Fintual",
+   "descripcion": "SUCURSAL BTC Transf. de Fintual AGF"
+  },
+  {
+   "fecha": "2026-04-16",
+   "tipo": "deposito",
+   "monto": 550000,
+   "cuenta": "Fintual",
+   "descripcion": "FULL PACK LYON Transf. para fintual"
+  },
+  {
+   "fecha": "2026-05-05",
+   "tipo": "deposito",
+   "monto": 30000,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "CASA MATRIZ PAC Ahorro"
+  },
+  {
+   "fecha": "2026-05-08",
+   "tipo": "retiro",
+   "monto": 400000,
+   "cuenta": "Fintual",
+   "descripcion": "SUCURSAL BTC Transf. de Fintual AGF"
+  },
+  {
+   "fecha": "2026-06-03",
+   "tipo": "retiro",
+   "monto": 500000,
+   "cuenta": "Fintual",
+   "descripcion": "SUCURSAL BTC Transf. de Fintual AGF"
+  },
+  {
+   "fecha": "2026-06-05",
+   "tipo": "deposito",
+   "monto": 30000,
+   "cuenta": "FFMM BanChile/PAC",
+   "descripcion": "CASA MATRIZ PAC Ahorro"
+  },
+  {
+   "fecha": "2026-06-08",
+   "tipo": "retiro",
+   "monto": 200000,
+   "cuenta": "Fintual",
+   "descripcion": "SUCURSAL BTC Transf. de Fintual AGF"
+  },
+  {
+   "fecha": "2026-06-18",
+   "tipo": "retiro",
+   "monto": 120000,
+   "cuenta": "Fintual",
+   "descripcion": "SUCURSAL BTC Transf. de Fintual AGF"
+  }
+ ]
+}

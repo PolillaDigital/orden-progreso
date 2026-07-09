@@ -1,0 +1,456 @@
+fecha,tipo,monto,categoria,subcategoria,descripcion,banco,cuenta
+2026-01-02,gasto,5044,Comisiones e intereses,Interés línea de crédito,SUCURSAL BTC CARGO INTERES LC CTA CTE,Banco Falabella,Cta Corriente
+2026-01-02,gasto,151,Comisiones e intereses,Impuestos bancarios,SUCURSAL BTC IMPUESTO DL 3475,Banco Falabella,Cta Corriente
+2026-01-02,gasto,6300,Compras varias,Otros,SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-02,gasto,4020,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-01-02,gasto,14830,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-02,gasto,7700,Compras varias,Otros,SUCURSAL BTC LA PALTA AS LAS CONDES CHL,Banco Falabella,Cta Corriente
+2026-01-02,gasto,47470,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO MERCADOL Las Condes,Banco Falabella,Cta Corriente
+2026-01-02,gasto,4600,Compras varias,Otros,SUCURSAL BTC HENDAYA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-02,gasto,35362,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Carolina Vald,Banco Falabella,Cta Corriente
+2026-01-02,gasto,1490,Compras varias,Otros,SUCURSAL BTC HENDAYA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-05,gasto,13880,Comunicación,Celular,SUCURSAL BTC PAGO WOM Movil,Banco Falabella,Cta Corriente
+2026-01-05,gasto,18950,Vivienda,Gas,SUCURSAL BTC PAGO Abastible Medidor - Bolet,Banco Falabella,Cta Corriente
+2026-01-05,gasto,19310,Vivienda,Agua,SUCURSAL BTC PAGO Aguas Andinas,Banco Falabella,Cta Corriente
+2026-01-05,gasto,12295,Vivienda,Luz,SUCURSAL BTC PAGO Enel,Banco Falabella,Cta Corriente
+2026-01-05,gasto,3440,Compras varias,Otros,SUCURSAL BTC EL GOLF SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-05,gasto,17577,Salud,Farmacia/Medicamentos,SUCURSAL BTC SALCOBRAND APOQUINDO SANTIAGO,Banco Falabella,Cta Corriente
+2026-01-05,gasto,20931,Salud,Seguros,SUCURSAL BTC MP SEGUROBICEVIDA Las Condes CHL,Banco Falabella,Cta Corriente
+2026-01-05,gasto,520000,Vivienda,Arriendo,SUCURSAL BTC Transf. para Susana Vallej,Banco Falabella,Cta Corriente
+2026-01-05,gasto,81019,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-05,gasto,1290,Compras varias,Otros,SUCURSAL BTC OKM METRO CHILE ESPANA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-05,gasto,7100,Compras varias,Otros,SUCURSAL BTC JAVIER ASTORGA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-05,gasto,5000,Compras varias,Otros,SUCURSAL BTC EL ABUELO SPA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-05,gasto,5100,Alimentación,Almacén/Feria,SUCURSAL BTC MERCADOPAGO HUEVOS Las Condes CHL,Banco Falabella,Cta Corriente
+2026-01-05,gasto,17800,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA,Banco Falabella,Cta Corriente
+2026-01-05,gasto,11200,Distracciones,Salidas a comer/Delivery,SUCURSAL BTC MERCADOPAGO CARLABAR Las Condes,Banco Falabella,Cta Corriente
+2026-01-05,gasto,20000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO SANTIAGO LP,Banco Falabella,Cta Corriente
+2026-01-05,gasto,30000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Carolina Vald,Banco Falabella,Cta Corriente
+2026-01-05,gasto,4200,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA MAYFE SANTIAGO,Banco Falabella,Cta Corriente
+2026-01-05,gasto,2700,Salud,Farmacia/Medicamentos,SUCURSAL BTC MERCADOPAGO PHARMACE Las Condes,Banco Falabella,Cta Corriente
+2026-01-05,gasto,10000,Compras varias,Otros,SUCURSAL BTC CHILE ESPANA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-05,gasto,40098,Apps y suscripciones,Suscripción streaming,FULL PACK LYON PAYU FLIXBUS SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-01-05,ingreso,5000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de Carolina Michelle Vald,Banco Falabella,Cta Vista
+2026-01-07,gasto,5170,Compras varias,Otros,SUCURSAL BTC EL GOLF SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-07,gasto,9990,Comunicación,Internet,SUCURSAL BTC Transf. para khipu CLBS A,Banco Falabella,Cta Corriente
+2026-01-07,gasto,209929,Deudas,Crédito Banco de Chile,PAP CENTINELA CREDITO S/PAC CENTRAL,Banco de Chile,Cta Vista 23324277
+2026-01-08,gasto,87447,Vivienda,Gastos comunes,SUCURSAL BTC Transf. para Edificio La F,Banco Falabella,Cta Corriente
+2026-01-09,gasto,7190,Transporte,Bencina,SUCURSAL BTC ARAMCO APOQUINDO-GERTR SANTIAGO,Banco Falabella,Cta Corriente
+2026-01-09,ingreso,10000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de Carolina Michelle Vald,Banco Falabella,Cta Vista
+2026-01-09,gasto,10000,Transferencias,Transferencia a terceros,FULL PACK LYON Transf. para Carolina Vald,Banco Falabella,Cta Vista
+2026-01-12,gasto,3070,Transporte,Bencina,SUCURSAL BTC ARAMCO APOQUINDO-GERTR SANTIAGO,Banco Falabella,Cta Corriente
+2026-01-12,gasto,15000,Efectivo,Giro en efectivo,SUCURSAL BTC GIRO CAJERO AUTOM. REDBANC CL,Banco Falabella,Cta Corriente
+2026-01-12,gasto,1380,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO LOSMASTE Las Condes,Banco Falabella,Cta Corriente
+2026-01-12,gasto,5000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Alejandra val,Banco Falabella,Cta Corriente
+2026-01-12,gasto,4600,Compras varias,Otros,SUCURSAL BTC ESPIGA DEL SUR SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-12,gasto,12000,Compras varias,Otros,SUCURSAL BTC AQUI ROBERTO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-12,gasto,1450,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERPAGO FRITZYFRITZ UOA CHL,Banco Falabella,Cta Corriente
+2026-01-12,gasto,10000,Compras varias,Otros,SUCURSAL BTC EL NOGAL SPA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-12,gasto,3880,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-01-12,gasto,2000,Transferencias,Transferencia a terceros,FULL PACK LYON Transf. para Renata Fuenza,Banco Falabella,Cta Vista
+2026-01-13,gasto,1300,Compras varias,Otros,SUCURSAL BTC JHOSMAR SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-13,gasto,4600,Compras varias,Otros,SUCURSAL BTC HENDAYA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-14,gasto,17000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Daniela Ortiz,Banco Falabella,Cta Corriente
+2026-01-14,gasto,4080,Compras varias,Otros,FULL PACK LYON SERVICIOS Y COMERCIAL LAS CONDES CHL,Banco Falabella,Cta Vista
+2026-01-15,gasto,1536,Compras varias,Otros,SUCURSAL BTC VENDOMATICA 618 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-16,gasto,6800,Compras varias,Otros,SUCURSAL BTC LA PALTA AS LAS CONDES CHL,Banco Falabella,Cta Corriente
+2026-01-16,gasto,2250,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-01-19,gasto,5000,Compras varias,Otros,SUCURSAL BTC CHILE ESPANA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-19,gasto,3390,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-01-19,gasto,4218,Alimentación,Almacén/Feria,SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-19,gasto,2850,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO PAULAFRU Las Condes,Banco Falabella,Cta Corriente
+2026-01-19,gasto,11500,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA,Banco Falabella,Cta Corriente
+2026-01-19,gasto,3173,Alimentación,Almacén/Feria,SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-19,gasto,2240,Compras varias,Otros,SUCURSAL BTC MATAQUITO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-01-19,gasto,1490,Compras varias,Otros,FULL PACK LYON HENDAYA SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-01-19,gasto,3300,Transferencias,Transferencia a terceros,FULL PACK LYON Transf. para Gsbriela Oyar,Banco Falabella,Cta Vista
+2026-01-19,ingreso,5000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de PATRICIA ANDREA LARA RAMIREZ,Banco Falabella,Cta Vista
+2026-01-19,gasto,35922,Vivienda,Luz,FULL PACK LYON Transf. para Enel Chile,Banco Falabella,Cta Vista
+2026-01-19,ingreso,6000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de Carolina Michelle Vald,Banco Falabella,Cta Vista
+2026-01-19,gasto,10100,Compras varias,Otros,FULL PACK LYON WEBPAY,Banco Falabella,Cta Vista
+2026-01-19,ingreso,40000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de Carolina Michelle Vald,Banco Falabella,Cta Vista
+2026-01-19,gasto,22467,Deudas,Tarjeta Líder/CMR (pago vía khipu),FULL PACK LYON Transf. para khipu CLBS A,Banco Falabella,Cta Vista
+2026-01-19,ingreso,22500,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de Carolina Michelle Vald,Banco Falabella,Cta Vista
+2026-01-20,gasto,2700,Compras varias,Otros,FULL PACK LYON SERVICIOS Y COMERCIAL LAS CONDES CHL,Banco Falabella,Cta Vista
+2026-01-20,ingreso,100000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO,Banco Falabella,Cta Vista
+2026-01-21,gasto,3719,Alimentación,Almacén/Feria,FULL PACK LYON DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-01-21,gasto,5000,Compras varias,Otros,FULL PACK LYON MT AUT ESTADIO NACIONA SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-01-22,gasto,1370,Compras varias,Otros,FULL PACK LYON TUU JONAS PROVIDENCE VILLARRICA CHL,Banco Falabella,Cta Vista
+2026-01-22,gasto,4790,Compras varias,Otros,FULL PACK LYON SAN BORJA 122 LOCAL SM SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-01-22,gasto,3800,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO COMERCIA Las Condes,Banco Falabella,Cta Vista
+2026-01-22,gasto,4570,Alimentación,Almacén/Feria,FULL PACK LYON MINIMARKET NAPOLES SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-01-22,gasto,13800,Distracciones,Salidas a comer/Delivery,FULL PACK LYON RESTAURANT LUNG MEN Y SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-01-23,gasto,6580,Compras varias,Otros,FULL PACK LYON CRISTIAN ARIEL MORALES CAUTIN CHL,Banco Falabella,Cta Vista
+2026-01-23,gasto,2600,Compras varias,Otros,FULL PACK LYON RedGloba JUANA LAURA M Villarrica CHL,Banco Falabella,Cta Vista
+2026-01-23,gasto,9000,Distracciones,Salidas a comer/Delivery,FULL PACK LYON Transf. para Caralina Ibar,Banco Falabella,Cta Vista
+2026-01-23,gasto,3300,Compras varias,Otros,FULL PACK LYON COMERCIAL HXH SPA VILLARRICA CHL,Banco Falabella,Cta Vista
+2026-01-26,gasto,2000,Compras varias,Otros,FULL PACK LYON TUU SOC OJOS DEL CABUR PUCON CHL,Banco Falabella,Cta Vista
+2026-01-26,gasto,2190,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO CASAMAR Las Condes,Banco Falabella,Cta Vista
+2026-01-26,ingreso,50000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de Carolina Michelle Vald,Banco Falabella,Cta Vista
+2026-01-26,gasto,8000,Transferencias,Transferencia a terceros,FULL PACK LYON Transf. para Luisa calfina,Banco Falabella,Cta Vista
+2026-01-26,gasto,1300,Compras varias,Otros,FULL PACK LYON KRIS PUCON CHL,Banco Falabella,Cta Vista
+2026-01-26,gasto,4900,Compras varias,Otros,FULL PACK LYON EMPRESAS DEL LAGO CAUTIN CHL,Banco Falabella,Cta Vista
+2026-01-26,gasto,15000,Efectivo,Giro en efectivo,FULL PACK LYON GIRO CAJERO AUTOM. REDBANC CL,Banco Falabella,Cta Vista
+2026-01-26,gasto,1500,Compras varias,Otros,FULL PACK LYON MARIA ELENA JARA CARRI CAUTIN CHL,Banco Falabella,Cta Vista
+2026-01-26,gasto,3000,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO CHURROLA Las Condes,Banco Falabella,Cta Vista
+2026-01-26,gasto,10000,Transferencias,Transferencia a terceros,FULL PACK LYON Transf. para Kati araya,Banco Falabella,Cta Vista
+2026-01-26,gasto,5100,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO BOULEVAR Las Condes,Banco Falabella,Cta Vista
+2026-01-26,gasto,10000,Transferencias,Transferencia a terceros,FULL PACK LYON Transf. para Claudia Contr,Banco Falabella,Cta Vista
+2026-01-27,gasto,6380,Compras varias,Otros,FULL PACK LYON ESPACIO LACUSTRE CAUTIN CHL,Banco Falabella,Cta Vista
+2026-01-27,gasto,3000,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO DANIELA Las Condes CHL,Banco Falabella,Cta Vista
+2026-01-27,gasto,7500,Transferencias,Transferencia a terceros,FULL PACK LYON Transf. para Karin,Banco Falabella,Cta Vista
+2026-01-27,gasto,4000,Distracciones,Salidas a comer/Delivery,FULL PACK LYON TUU FABRICA DE EMPANAD PUCON CHL,Banco Falabella,Cta Vista
+2026-01-28,ingreso,17170,Ingreso,Devolución/Abono,CASA MATRIZ DEV.PAYU *FLIXB,Banco Falabella,Cta Vista
+2026-01-28,gasto,1290,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO SOCIEDAD Las Condes,Banco Falabella,Cta Vista
+2026-01-28,gasto,1300,Compras varias,Otros,FULL PACK LYON LABODEGUITA VILLARRICA CHL,Banco Falabella,Cta Vista
+2026-01-28,ingreso,4500,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de CLAUDIA ANDREACONTRERAS,Banco Falabella,Cta Vista
+2026-01-28,gasto,20000,Efectivo,Giro en efectivo,FULL PACK LYON GIRO CAJERO AUTOM. REDBANC CL,Banco Falabella,Cta Vista
+2026-01-29,gasto,960,Compras varias,Otros,FULL PACK LYON PUCON PUCON CHL,Banco Falabella,Cta Vista
+2026-01-30,gasto,12000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Javiera yanez,Banco Falabella,Cta Corriente
+2026-01-30,gasto,4000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Edith morales,Banco Falabella,Cta Corriente
+2026-01-30,gasto,86000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Carolina Vald,Banco Falabella,Cta Corriente
+2026-01-30,ingreso,1618495,Ingreso,Sueldo,SUCURSAL BTC Remuneraciones,Banco Falabella,Cta Corriente
+2026-01-30,gasto,14250,Alimentación,Almacén/Feria,FULL PACK LYON QUESOS LA GRANJITA VILLARRICA CHL,Banco Falabella,Cta Vista
+2026-01-30,gasto,7000,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERPAGO ETIKETANEGRA VILLARRICA CHL,Banco Falabella,Cta Vista
+2026-01-30,gasto,8298,Compras varias,Otros,FULL PACK LYON MAICAO VILLARRICA 2 VILLARRICA CHL,Banco Falabella,Cta Vista
+2026-01-30,gasto,3820,Compras varias,Otros,FULL PACK LYON INVERSIONES INMOBILIAR CAUTIN CHL,Banco Falabella,Cta Vista
+2026-02-02,gasto,4764,Comisiones e intereses,Interés línea de crédito,SUCURSAL BTC CARGO INTERES LC CTA CTE,Banco Falabella,Cta Corriente
+2026-02-02,gasto,135,Comisiones e intereses,Impuestos bancarios,SUCURSAL BTC IMPUESTO DL 3475,Banco Falabella,Cta Corriente
+2026-02-02,gasto,4050,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-02-02,gasto,20000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO EST.CENTRAL LP,Banco Falabella,Cta Corriente
+2026-02-02,gasto,1350,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO MINIMARK Las Condes,Banco Falabella,Cta Corriente
+2026-02-02,gasto,4000,Compras varias,Otros,SUCURSAL BTC TUU ANA IRIS PALMA QUE PUCON CHL,Banco Falabella,Cta Corriente
+2026-02-03,gasto,520000,Vivienda,Arriendo,SUCURSAL BTC Transf. para Susana Vallej,Banco Falabella,Cta Corriente
+2026-02-03,gasto,10000,Compras varias,Otros,SUCURSAL BTC CHILE ESPANA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-04,gasto,2800,Compras varias,Otros,SUCURSAL BTC TUU EL NEUQUINO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-04,gasto,11300,Compras varias,Otros,SUCURSAL BTC HELADOS MO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-05,gasto,1990,Compras varias,Otros,SUCURSAL BTC HENDAYA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-05,gasto,10000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Sara Rigollet,Banco Falabella,Cta Corriente
+2026-02-05,gasto,9990,Comunicación,Internet,SUCURSAL BTC Transf. para khipu CLBS A,Banco Falabella,Cta Corriente
+2026-02-05,gasto,13880,Comunicación,Celular,SUCURSAL BTC PAGO WOM Movil,Banco Falabella,Cta Corriente
+2026-02-05,gasto,14550,Vivienda,Gas,SUCURSAL BTC PAGO Abastible Medidor - Bolet,Banco Falabella,Cta Corriente
+2026-02-05,gasto,9540,Vivienda,Agua,SUCURSAL BTC PAGO Aguas Andinas,Banco Falabella,Cta Corriente
+2026-02-05,gasto,14562,Vivienda,Luz,SUCURSAL BTC PAGO Enel,Banco Falabella,Cta Corriente
+2026-02-05,gasto,31890,Deudas,Tarjeta CMR (pago),SUCURSAL BTC Transf para Pago Tarjeta CMR,Banco Falabella,Cta Corriente
+2026-02-05,gasto,2370,Compras varias,Otros,SUCURSAL BTC HENDAYA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-05,gasto,20904,Salud,Seguros,SUCURSAL BTC MP SEGUROBICEVIDA Las Condes CHL,Banco Falabella,Cta Corriente
+2026-02-05,gasto,1091,Alimentación,Almacén/Feria,SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-06,gasto,70219,Deudas,Tarjeta Líder/CMR (pago vía khipu),SUCURSAL BTC Transf. para khipu CLBS A,Banco Falabella,Cta Corriente
+2026-02-06,gasto,88081,Vivienda,Gastos comunes,SUCURSAL BTC Transf. para Edificio La F,Banco Falabella,Cta Corriente
+2026-02-06,gasto,3180,Transporte,Bencina,SUCURSAL BTC ARAMCO APOQUINDO-GERTR SANTIAGO,Banco Falabella,Cta Corriente
+2026-02-06,gasto,3840,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-02-09,gasto,1450,Compras varias,Otros,SUCURSAL BTC HENDAYA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-09,gasto,3190,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-02-09,gasto,6499,Compras varias,Otros,SUCURSAL BTC MAICAO PORTAL NUNOA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-09,gasto,1250,Alimentación,Almacén/Feria,SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-09,gasto,19000,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA,Banco Falabella,Cta Corriente
+2026-02-09,gasto,30000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO SANTIAGO LP,Banco Falabella,Cta Corriente
+2026-02-09,gasto,59287,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-10,gasto,3180,Compras varias,Otros,SUCURSAL BTC HAULMER STOP MARKET SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-10,gasto,420,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-02-10,gasto,13000,Compras varias,Otros,SUCURSAL BTC PANDEMIA TATTOO 42 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-11,gasto,2500,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO DONDEPAN Las Condes,Banco Falabella,Cta Corriente
+2026-02-11,gasto,2380,Compras varias,Otros,SUCURSAL BTC HENDAYA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-11,gasto,4490,Compras varias,Otros,SUCURSAL BTC HENDAYA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-11,ingreso,10000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de LEON MALGUE VALERIA DE LOS AN,Banco Falabella,Cta Vista
+2026-02-12,gasto,3000,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO DONDEPAN Las Condes,Banco Falabella,Cta Corriente
+2026-02-12,gasto,18988,Deudas,Tarjeta Líder/CMR (pago vía khipu),FULL PACK LYON Transf. para khipu CLBS A,Banco Falabella,Cta Vista
+2026-02-12,ingreso,18500,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de Carolina Michelle Vald,Banco Falabella,Cta Vista
+2026-02-13,gasto,6100,Compras varias,Otros,SUCURSAL BTC HENDAYA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-13,gasto,2990,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-02-13,gasto,1390,Transporte,Bencina,SUCURSAL BTC ARAMCO APOQUINDO-GERTR SANTIAGO,Banco Falabella,Cta Corriente
+2026-02-13,gasto,3752,Compras varias,Otros,SUCURSAL BTC C. VERDE APOQUINDO3539 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-16,gasto,5300,Compras varias,Otros,SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-16,gasto,2100,Alimentación,Almacén/Feria,SUCURSAL BTC ALMACEN CONGO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-16,gasto,380000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Victor Llanos,Banco Falabella,Cta Corriente
+2026-02-17,gasto,5000,Compras varias,Otros,SUCURSAL BTC CHILE ESPANA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-18,gasto,700,Alimentación,Almacén/Feria,SUCURSAL BTC VERDULERIA MCCOOL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-02-18,gasto,5300,Transporte,Transporte público/PRT,FULL PACK LYON PRT NUNOA 2 SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-18,gasto,10000,Transporte,Bencina,FULL PACK LYON COPEC ZERVO LAS CONDES CHL,Banco Falabella,Cta Vista
+2026-02-18,gasto,2900,Alimentación,Almacén/Feria,FULL PACK LYON ALMACEN DON ELIAS SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-18,gasto,2900,Compras varias,Otros,FULL PACK LYON LA CASA DEL PERNO SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-18,gasto,8000,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO COLOMBA Las Condes,Banco Falabella,Cta Vista
+2026-02-18,ingreso,60000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN,Banco Falabella,Cta Vista
+2026-02-19,gasto,3790,Alimentación,Almacén/Feria,FULL PACK LYON ALMACEN CONGO SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-19,gasto,9700,Compras varias,Otros,FULL PACK LYON LA ESTRELLA SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-20,ingreso,2681711,Ingreso,Pago de clientes (Bigbuda),SUCURSAL BTC Pago Proveedores,Banco Falabella,Cta Corriente
+2026-02-20,gasto,2760,Compras varias,Otros,FULL PACK LYON MACUL 2 SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-20,ingreso,120000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO,Banco Falabella,Cta Vista
+2026-02-23,gasto,9000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Carolina Vald,Banco Falabella,Cta Corriente
+2026-02-23,gasto,60000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Margarita guz,Banco Falabella,Cta Corriente
+2026-02-23,gasto,2190,Alimentación,Almacén/Feria,FULL PACK LYON PANADERIA ORIENTE SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-23,gasto,10600,Compras varias,Otros,FULL PACK LYON CHANG LE SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-23,gasto,20000,Alimentación,Almacén/Feria,FULL PACK LYON COMERCIALIZADORA DE FR CORDILLERA,Banco Falabella,Cta Vista
+2026-02-23,gasto,2300,Distracciones,Salidas a comer/Delivery,FULL PACK LYON BOTILLERIA JR SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-23,gasto,30000,Compras varias,Otros,FULL PACK LYON BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Vista
+2026-02-23,gasto,5999,Alimentación,Almacén/Feria,FULL PACK LYON DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-02-23,gasto,212663,Deudas,Crédito Banco de Chile,PAP CENTINELA CREDITO S/PAC CENTRAL 0,Banco de Chile,Cta Vista 23324277
+2026-02-25,gasto,36000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Carolina Vald,Banco Falabella,Cta Corriente
+2026-02-27,gasto,9000,Compras varias,Otros,CASA MATRIZ Atelier 306,Banco Falabella,Cta Corriente
+2026-02-27,gasto,3000,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO LAPICADE Las Condes CHL,Banco Falabella,Cta Corriente
+2026-02-27,gasto,2040,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO PRODUCTO Las Condes,Banco Falabella,Cta Corriente
+2026-03-02,gasto,95,Comisiones e intereses,Impuestos bancarios,SUCURSAL BTC IMPUESTO DL 3475,Banco Falabella,Cta Corriente
+2026-03-02,gasto,961,Comisiones e intereses,Interés línea de crédito,SUCURSAL BTC CARGO INTERES LC CTA CTE,Banco Falabella,Cta Corriente
+2026-03-02,ingreso,1,Ingreso,Retiro/Sueldo Bigbuda,SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES,Banco Falabella,Cta Corriente
+2026-03-02,gasto,14000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Rene Munoz Qu,Banco Falabella,Cta Corriente
+2026-03-02,gasto,9430,Alimentación,Supermercado,SUCURSAL BTC UNIMARC I. C. PINTO I SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-02,gasto,4916,Alimentación,Almacén/Feria,SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-02,gasto,4980,Distracciones,Salidas a comer/Delivery,SUCURSAL BTC BOTILLERIA LA REINA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-02,gasto,2250,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-03-02,gasto,30000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Corriente
+2026-03-02,gasto,10500,Transporte,Bencina,SUCURSAL BTC COPEC 60069 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-02,gasto,4000,Compras varias,Otros,SUCURSAL BTC INVERSIONES BELINDA MA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-03,gasto,4107,Alimentación,Almacén/Feria,SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-04,ingreso,214286,Ingreso,Retiro/Sueldo Bigbuda,SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES,Banco Falabella,Cta Corriente
+2026-03-04,gasto,10000,Transporte,Bencina,SUCURSAL BTC COPEC ZERVO LAS CONDES CHL,Banco Falabella,Cta Corriente
+2026-03-05,gasto,20966,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MP QUEPLAN Las Condes CHL,Banco Falabella,Cta Corriente
+2026-03-05,gasto,40866,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-06,gasto,13510,Alimentación,Supermercado,FULL PACK LYON HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-03-06,gasto,209495,Deudas,Crédito Banco de Chile,PAGO PRESTAMO INTERNET 0,Banco de Chile,Cta Vista 23324277
+2026-03-09,gasto,1700,Compras varias,Otros,FULL PACK LYON 3909 - POINT 24H SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-03-09,gasto,5000,Compras varias,Otros,FULL PACK LYON HOSPITALES SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-03-09,gasto,2150,Alimentación,Almacén/Feria,FULL PACK LYON RedGloba EMPORIO DEL M SANJOSEDEMAIP,Banco Falabella,Cta Vista
+2026-03-09,gasto,20000,Transporte,Bencina,FULL PACK LYON COPEC 60069 SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-03-09,gasto,4000,Compras varias,Otros,FULL PACK LYON COMERCIAL MULTIDETERGE SANTIAGO,Banco Falabella,Cta Vista
+2026-03-10,gasto,560000,Vivienda,Arriendo,SUCURSAL BTC Transf. para Susana Vallej,Banco Falabella,Cta Corriente
+2026-03-12,gasto,4067,Alimentación,Almacén/Feria,SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-12,gasto,1664,Alimentación,Almacén/Feria,SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-12,gasto,3000,Compras varias,Otros,SUCURSAL BTC INVERSIONES EL OLIVO S SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-12,gasto,3800,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO COMERCIA Las Condes,Banco Falabella,Cta Corriente
+2026-03-12,gasto,5026,Alimentación,Almacén/Feria,SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-12,gasto,10000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Corriente
+2026-03-13,gasto,6700,Compras varias,Otros,SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-13,ingreso,2201,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de 0HRS TEF C LOS ANDES CRED Y P,Banco Falabella,Cta Vista
+2026-03-16,gasto,23700,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-16,gasto,700,Compras varias,Otros,SUCURSAL BTC ESO Y PATAGUA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-16,gasto,6900,Compras varias,Otros,SUCURSAL BTC SumUp Wenos Pal Huev Penalolen CHL,Banco Falabella,Cta Corriente
+2026-03-16,gasto,19500,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA,Banco Falabella,Cta Corriente
+2026-03-16,gasto,20000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Corriente
+2026-03-16,gasto,9990,Comunicación,Internet,FULL PACK LYON Transf. para khipu CLBS D,Banco Falabella,Cta Vista
+2026-03-16,ingreso,20000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO,Banco Falabella,Cta Vista
+2026-03-16,gasto,2390,Alimentación,Almacén/Feria,FULL PACK LYON PANADERIA ORIENTE SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-03-19,gasto,20000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Sara Rigollet,Banco Falabella,Cta Corriente
+2026-03-19,gasto,12000,Compras varias,Otros,SUCURSAL BTC WEBPAY,Banco Falabella,Cta Corriente
+2026-03-19,gasto,193563,Deudas,Tarjeta Líder/CMR (pago vía khipu),SUCURSAL BTC Transf. para khipu CLBS D,Banco Falabella,Cta Corriente
+2026-03-19,gasto,36000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Carolina Vald,Banco Falabella,Cta Corriente
+2026-03-19,gasto,10200,Vivienda,Gas,SUCURSAL BTC PAGO Abastible Medidor - Bolet,Banco Falabella,Cta Corriente
+2026-03-19,gasto,9080,Vivienda,Agua,SUCURSAL BTC PAGO Aguas Andinas,Banco Falabella,Cta Corriente
+2026-03-19,gasto,12959,Vivienda,Luz,SUCURSAL BTC PAGO Enel,Banco Falabella,Cta Corriente
+2026-03-19,gasto,88647,Vivienda,Gastos comunes,SUCURSAL BTC Transf. para Edificio La F,Banco Falabella,Cta Corriente
+2026-03-20,gasto,8025,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO LOSMASTE Las Condes,Banco Falabella,Cta Corriente
+2026-03-20,gasto,6860,Transporte,Bencina,SUCURSAL BTC ARAMCO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-20,gasto,1500,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO FLORES Las Condes CHL,Banco Falabella,Cta Corriente
+2026-03-20,gasto,29343,Compras varias,Otros,SUCURSAL BTC WEBPAY,Banco Falabella,Cta Corriente
+2026-03-23,gasto,8797,Alimentación,Almacén/Feria,SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-23,gasto,1400,Compras varias,Otros,SUCURSAL BTC SumUp MULTISERVICIOS Macul CHL,Banco Falabella,Cta Corriente
+2026-03-23,gasto,60592,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-23,gasto,7550,Alimentación,Almacén/Feria,SUCURSAL BTC MINIMARKET NAPOLES SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-26,gasto,6290,Compras varias,Otros,SUCURSAL BTC MC DONALDS SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-27,gasto,34876,Compras varias,Otros,SUCURSAL BTC MUNICIPALIDAD SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-27,gasto,3590,Alimentación,Almacén/Feria,SUCURSAL BTC VERDULERIA MCCOOL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-27,gasto,3454,Compras varias,Otros,SUCURSAL BTC PANIFICIO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-27,gasto,2416,Compras varias,Otros,SUCURSAL BTC SB 617 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-30,gasto,10900,Compras varias,Otros,SUCURSAL BTC CHANG LE SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-30,gasto,16841,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-30,gasto,3980,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-03-30,gasto,5000,Compras varias,Otros,SUCURSAL BTC CHILE ESPANA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-30,gasto,4700,Compras varias,Otros,SUCURSAL BTC DON AQUILES SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-03-30,gasto,16000,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA,Banco Falabella,Cta Corriente
+2026-03-30,gasto,10000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Sylvia Avila,Banco Falabella,Cta Corriente
+2026-03-30,gasto,30000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Corriente
+2026-03-30,ingreso,40000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN,Banco Falabella,Cta Vista
+2026-03-31,gasto,16000,Transporte,Bencina,SUCURSAL BTC ARAMCO NUNOA CHL,Banco Falabella,Cta Corriente
+2026-03-31,gasto,1205,Alimentación,Almacén/Feria,SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-01,gasto,4151,Comisiones e intereses,Interés línea de crédito,SUCURSAL BTC CARGO INTERES LC CTA CTE,Banco Falabella,Cta Corriente
+2026-04-01,gasto,101,Comisiones e intereses,Impuestos bancarios,SUCURSAL BTC IMPUESTO DL 3475,Banco Falabella,Cta Corriente
+2026-04-01,gasto,15000,Compras varias,Otros,FULL PACK LYON WEBPAY,Banco Falabella,Cta Vista
+2026-04-02,gasto,38025,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-02,gasto,3000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Franklin Ilab,Banco Falabella,Cta Corriente
+2026-04-02,ingreso,15000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN,Banco Falabella,Cta Vista
+2026-04-02,gasto,9702,Transporte,Bencina,FULL PACK LYON COPEC APP SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-04-06,gasto,19755,Alimentación,Almacén/Feria,SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-06,gasto,14406,Vivienda,Luz,SUCURSAL BTC PAGO Enel,Banco Falabella,Cta Corriente
+2026-04-06,gasto,14400,Vivienda,Gas,SUCURSAL BTC PAGO Abastible Medidor - Bolet,Banco Falabella,Cta Corriente
+2026-04-06,gasto,11450,Vivienda,Agua,SUCURSAL BTC PAGO Aguas Andinas,Banco Falabella,Cta Corriente
+2026-04-06,gasto,96019,Vivienda,Gastos comunes,SUCURSAL BTC Transf. para Edificio La F,Banco Falabella,Cta Corriente
+2026-04-06,gasto,560000,Vivienda,Arriendo,SUCURSAL BTC Transf. para Susana Vallej,Banco Falabella,Cta Corriente
+2026-04-06,gasto,20981,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MP QUEPLAN Las Condes CHL,Banco Falabella,Cta Corriente
+2026-04-06,ingreso,1000000,Ingreso,Retiro/Sueldo Bigbuda,SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES,Banco Falabella,Cta Corriente
+2026-04-06,gasto,5726,Alimentación,Almacén/Feria,SUCURSAL BTC PANADERIA ORIENTE SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-06,gasto,2990,Compras varias,Otros,SUCURSAL BTC INVERSIONES FARMACEU SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-06,gasto,7990,Compras varias,Otros,SUCURSAL BTC RedGloba MI CIELO TOZC Quqoa CHL,Banco Falabella,Cta Corriente
+2026-04-06,gasto,15000,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO CORPAQUA Las Condes,Banco Falabella,Cta Vista
+2026-04-07,gasto,9990,Comunicación,Internet,SUCURSAL BTC Transf. para khipu CLBS A,Banco Falabella,Cta Corriente
+2026-04-07,gasto,19250,Compras varias,Otros,SUCURSAL BTC ELKIKA LTDA. SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-07,gasto,84500,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO CORPORAC Las Condes,Banco Falabella,Cta Corriente
+2026-04-07,gasto,119105,Deudas,Tarjeta Líder/CMR (pago vía khipu),SUCURSAL BTC Transf. para khipu CLBS A,Banco Falabella,Cta Corriente
+2026-04-08,gasto,3200,Compras varias,Otros,SUCURSAL BTC INVERSIONES EL OLIVO S SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-08,gasto,209929,Deudas,Crédito Banco de Chile,PAP CENTINELA CREDITO S/PAC CENTRAL 0,Banco de Chile,Cta Vista 23324277
+2026-04-09,gasto,2906,Compras varias,Otros,SUCURSAL BTC ACHOLADO MARKET SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-10,gasto,4100,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-04-10,gasto,3200,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO HERNANDE Las Condes,Banco Falabella,Cta Vista
+2026-04-10,gasto,12350,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO LOSMASTE Las Condes,Banco Falabella,Cta Vista
+2026-04-13,gasto,19500,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA,Banco Falabella,Cta Corriente
+2026-04-13,gasto,6410,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-04-13,gasto,30000,Transferencias,Transferencia a terceros,FULL PACK LYON Transf. para Diego buegosb,Banco Falabella,Cta Vista
+2026-04-13,ingreso,30000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN,Banco Falabella,Cta Vista
+2026-04-13,gasto,19500,Distracciones,Salidas a comer/Delivery,FULL PACK LYON MERCADOPAGO CARLABAR Las Condes,Banco Falabella,Cta Vista
+2026-04-13,ingreso,10000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO,Banco Falabella,Cta Vista
+2026-04-14,gasto,4019,Compras varias,Otros,SUCURSAL BTC AHUM L282 PROVIDENCI 2 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-16,gasto,223545,Deudas,Línea de crédito (pago),SUCURSAL BTC PAGO DE LINEA DE CREDITO,Banco Falabella,Cta Corriente
+2026-04-16,gasto,36000,Transferencias,Transferencia a terceros,FULL PACK LYON Transf. para Carolina Vald,Banco Falabella,Cta Vista
+2026-04-17,gasto,1297,Compras varias,Otros,SUCURSAL BTC SumUp IMPORTACIONES Nunoa CHL,Banco Falabella,Cta Corriente
+2026-04-17,gasto,2700,Compras varias,Otros,SUCURSAL BTC COMERCIAL ELISEO SPA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-17,gasto,5570,Compras varias,Otros,FULL PACK LYON WEBPAY,Banco Falabella,Cta Vista
+2026-04-20,gasto,3390,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-04-20,gasto,6729,Compras varias,Otros,SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-20,gasto,33550,Compras varias,Otros,SUCURSAL BTC GOLFO DI NAPOLI SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-20,gasto,4000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Lizette rozas,Banco Falabella,Cta Corriente
+2026-04-20,gasto,7500,Compras varias,Otros,SUCURSAL BTC SumUp Wenos Pal Huev Penalolen CHL,Banco Falabella,Cta Corriente
+2026-04-20,gasto,6000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Nancy catalan,Banco Falabella,Cta Corriente
+2026-04-20,gasto,30000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Corriente
+2026-04-20,ingreso,20000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO,Banco Falabella,Cta Vista
+2026-04-20,gasto,15048,Transporte,Bencina,FULL PACK LYON COPEC APP SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-04-22,gasto,1000,Alimentación,Almacén/Feria,SUCURSAL BTC ALMACEN CONGO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-23,gasto,710,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-04-23,gasto,6900,Compras varias,Otros,SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-23,gasto,15000,Compras varias,Otros,FULL PACK LYON COMBUSTIBLES EL NOGAL NUNOA CHL,Banco Falabella,Cta Vista
+2026-04-23,gasto,5570,Compras varias,Otros,FULL PACK LYON WEBPAY,Banco Falabella,Cta Vista
+2026-04-24,gasto,3000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Patricia sala,Banco Falabella,Cta Corriente
+2026-04-24,gasto,3340,Alimentación,Almacén/Feria,FULL PACK LYON COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Vista
+2026-04-27,gasto,6000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Nancy catalan,Banco Falabella,Cta Corriente
+2026-04-27,gasto,30000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Corriente
+2026-04-28,gasto,5100,Compras varias,Otros,SUCURSAL BTC LA TIENDITA VERDE SANTIAG 2026-04-27,Banco Falabella,Cta Corriente
+2026-04-28,gasto,3899,Compras varias,Otros,SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAG 2026-04-,Banco Falabella,Cta Corriente
+2026-04-28,gasto,20000,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DE FR CORDILL 2026-,Banco Falabella,Cta Corriente
+2026-04-28,gasto,2350,Compras varias,Otros,SUCURSAL BTC L.V.O. SANTIAG 2026-04-27,Banco Falabella,Cta Corriente
+2026-04-28,gasto,1527,Compras varias,Otros,SUCURSAL BTC ACHOLADO MARKET SANTIAG 2026-04-27,Banco Falabella,Cta Corriente
+2026-04-28,gasto,6770,Compras varias,Otros,SUCURSAL BTC MC DONALDS SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-28,gasto,10000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO PROVIDENCIA LP,Banco Falabella,Cta Corriente
+2026-04-29,gasto,8477,Alimentación,Almacén/Feria,SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-29,gasto,4500,Compras varias,Otros,SUCURSAL BTC LA TIENDITA VERDE SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-04-29,gasto,9838,Transporte,Bencina,FULL PACK LYON COPEC APP SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-04-30,gasto,4390,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-05-04,gasto,4973,Comisiones e intereses,Interés línea de crédito,SUCURSAL BTC CARGO INTERES LC CTA CTE,Banco Falabella,Cta Corriente
+2026-05-04,gasto,111,Comisiones e intereses,Impuestos bancarios,SUCURSAL BTC IMPUESTO DL 3475,Banco Falabella,Cta Corriente
+2026-05-04,gasto,47,Compras varias,Otros,SUCURSAL BTC CARGO INTSOBREGIRO NO PACTADO,Banco Falabella,Cta Corriente
+2026-05-04,gasto,7700,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-05-04,gasto,4687,Compras varias,Otros,SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-04,gasto,1800,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO HERNANDE Las Condes,Banco Falabella,Cta Corriente
+2026-05-04,gasto,10300,Compras varias,Otros,SUCURSAL BTC LA ESTRELLA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-04,gasto,16300,Compras varias,Otros,SUCURSAL BTC INVERSIONES VENEZIA SP SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-05,gasto,1000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Leonardo Vida,Banco Falabella,Cta Corriente
+2026-05-06,gasto,95813,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MP GC-EDIFITO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-06,gasto,9990,Comunicación,Internet,SUCURSAL BTC Transf. para khipu CLBS A,Banco Falabella,Cta Corriente
+2026-05-06,gasto,18371,Vivienda,Luz,SUCURSAL BTC PAGO Enel,Banco Falabella,Cta Corriente
+2026-05-06,gasto,16990,Comunicación,Celular,SUCURSAL BTC PAGO WOM Movil,Banco Falabella,Cta Corriente
+2026-05-06,gasto,19100,Vivienda,Gas,SUCURSAL BTC PAGO Abastible Medidor - Bolet,Banco Falabella,Cta Corriente
+2026-05-06,gasto,14290,Vivienda,Agua,SUCURSAL BTC PAGO Aguas Andinas,Banco Falabella,Cta Corriente
+2026-05-06,gasto,560000,Vivienda,Arriendo,SUCURSAL BTC Transf. para Susana Vallej,Banco Falabella,Cta Corriente
+2026-05-06,gasto,21162,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MP QUEPLAN Las Condes CHL,Banco Falabella,Cta Corriente
+2026-05-06,ingreso,1000000,Ingreso,Retiro/Sueldo Bigbuda,SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES,Banco Falabella,Cta Corriente
+2026-05-07,gasto,8000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Margarita guz,Banco Falabella,Cta Corriente
+2026-05-08,gasto,2000,Compras varias,Otros,SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-08,gasto,14246,Alimentación,Almacén/Feria,SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-08,gasto,40000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Corriente
+2026-05-08,gasto,7832,Compras varias,Otros,SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-08,gasto,130000,Deudas,Tarjeta Líder/CMR (pago vía khipu),SUCURSAL BTC Transf. para khipu CLBS A,Banco Falabella,Cta Corriente
+2026-05-08,gasto,7420,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-05-08,gasto,33129,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO MERCADOL Las Condes,Banco Falabella,Cta Corriente
+2026-05-08,gasto,209888,Deudas,Crédito Banco de Chile,PAP CENTINELA CREDITO S/PAC CENTRAL 0,Banco de Chile,Cta Vista 23324277
+2026-05-11,gasto,1390,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-05-11,gasto,20000,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DE FR CORDILLERA,Banco Falabella,Cta Corriente
+2026-05-11,gasto,2400,Compras varias,Otros,SUCURSAL BTC SumUp MCCOOL Macul CHL,Banco Falabella,Cta Corriente
+2026-05-11,gasto,2713,Compras varias,Otros,SUCURSAL BTC PANIFICIO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-12,gasto,55400,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-14,gasto,8182,Compras varias,Otros,SUCURSAL BTC CV 961 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-15,gasto,17200,Distracciones,Salidas a comer/Delivery,SUCURSAL BTC RESTAURANT LUNG MEN Y SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-18,gasto,39011,Alimentación,Supermercado,SUCURSAL BTC JUMBO NUNOA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-18,gasto,1990,Compras varias,Otros,SUCURSAL BTC TB PORTAL NUNOA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-18,gasto,13640,Compras varias,Otros,SUCURSAL BTC INDIGO SPA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-18,gasto,12500,Compras varias,Otros,SUCURSAL BTC POOL DE LELAS SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-19,gasto,1800,Compras varias,Otros,SUCURSAL BTC REPUBLIC PARKING NUNOA CHL,Banco Falabella,Cta Corriente
+2026-05-19,gasto,4097,Compras varias,Otros,SUCURSAL BTC DAVILA NUNOA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-20,gasto,4400,Alimentación,Almacén/Feria,SUCURSAL BTC ALMACEN CONGO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-20,gasto,6680,Compras varias,Otros,SUCURSAL BTC EL SURENO SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-20,gasto,5570,Compras varias,Otros,SUCURSAL BTC WEBPAY,Banco Falabella,Cta Corriente
+2026-05-22,gasto,6558,Alimentación,Almacén/Feria,SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-26,gasto,27495,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-05-27,ingreso,5570,Ingreso,Devolución/Reembolso,CASA MATRIZ DEV.ACHS SALUD,Banco Falabella,Cta Corriente
+2026-05-27,gasto,25000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Juan Pablo,Banco Falabella,Cta Corriente
+2026-05-29,gasto,5490,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO FARMAINT Las Condes,Banco Falabella,Cta Corriente
+2026-05-29,gasto,22480,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO PAPAJOHN Las Condes,Banco Falabella,Cta Corriente
+2026-06-01,gasto,120,Comisiones e intereses,Impuestos bancarios,SUCURSAL BTC IMPUESTO DL 3475,Banco Falabella,Cta Corriente
+2026-06-01,gasto,6019,Comisiones e intereses,Interés línea de crédito,SUCURSAL BTC CARGO INTERES LC CTA CTE,Banco Falabella,Cta Corriente
+2026-06-01,gasto,7,Compras varias,Otros,SUCURSAL BTC CARGO INTSOBREGIRO NO PACTADO,Banco Falabella,Cta Corriente
+2026-06-01,gasto,450,Compras varias,Otros,SUCURSAL BTC RINCONES DEL CHOAPA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-01,gasto,2190,Compras varias,Otros,SUCURSAL BTC SumUp S. M. MARKET Nunoa CHL,Banco Falabella,Cta Corriente
+2026-06-01,gasto,3000,Compras varias,Otros,SUCURSAL BTC SORPRESAS CHARBEL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-01,gasto,2400,Compras varias,Otros,SUCURSAL BTC MACUL 2 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-01,gasto,10033,Transporte,Bencina,FULL PACK LYON COPEC APP SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-06-01,ingreso,15000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN,Banco Falabella,Cta Vista
+2026-06-01,ingreso,15000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de SARA LUISA RIGOLLET BRAVO,Banco Falabella,Cta Vista
+2026-06-02,gasto,2849,Alimentación,Almacén/Feria,SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-02,gasto,23770,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-02,gasto,5570,Compras varias,Otros,FULL PACK LYON WEBPAY,Banco Falabella,Cta Vista
+2026-06-03,gasto,500000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Margarita guz,Banco Falabella,Cta Corriente
+2026-06-03,gasto,479990,Compras varias,Otros,SUCURSAL BTC Compra Falabella.com D P . CHL,Banco Falabella,Cta Corriente
+2026-06-03,ingreso,500000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN,Banco Falabella,Cta Vista
+2026-06-04,gasto,80000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Emma belandri,Banco Falabella,Cta Corriente
+2026-06-05,gasto,3370,Alimentación,Almacén/Feria,SUCURSAL BTC VERDULERIA MCCOOL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-05,gasto,15990,Comunicación,Celular,SUCURSAL BTC PAGO WOM Movil,Banco Falabella,Cta Corriente
+2026-06-05,gasto,46564,Vivienda,Luz,SUCURSAL BTC PAGO Enel,Banco Falabella,Cta Corriente
+2026-06-05,gasto,29350,Vivienda,Gas,SUCURSAL BTC PAGO Abastible Medidor - Bolet,Banco Falabella,Cta Corriente
+2026-06-05,gasto,15970,Vivienda,Agua,SUCURSAL BTC PAGO Aguas Andinas,Banco Falabella,Cta Corriente
+2026-06-05,gasto,85821,Vivienda,Gastos comunes,SUCURSAL BTC Transf. para Edificio La F,Banco Falabella,Cta Corriente
+2026-06-05,gasto,560000,Vivienda,Arriendo,SUCURSAL BTC Transf. para Susana Vallej,Banco Falabella,Cta Corriente
+2026-06-05,gasto,21421,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MP QUEPLAN Las Condes CHL,Banco Falabella,Cta Corriente
+2026-06-05,ingreso,1000000,Ingreso,Retiro/Sueldo Bigbuda,SUCURSAL BTC Transf. de BIGBUDA SERVICIOS DIGITALES,Banco Falabella,Cta Corriente
+2026-06-08,gasto,31033,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-08,gasto,100000,Deudas,Tarjeta Líder/CMR (pago vía khipu),SUCURSAL BTC Transf. para khipu CLBS A,Banco Falabella,Cta Corriente
+2026-06-08,gasto,20000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Corriente
+2026-06-08,gasto,3258,Compras varias,Otros,SUCURSAL BTC REAL-DEBRID LEVALLOIS-PER FRA,Banco Falabella,Cta Corriente
+2026-06-08,gasto,210242,Deudas,Crédito Banco de Chile,PAP CENTINELA CREDITO S/PAC CENTRAL 0,Banco de Chile,Cta Vista 23324277
+2026-06-09,gasto,5570,Compras varias,Otros,SUCURSAL BTC WEBPAY,Banco Falabella,Cta Corriente
+2026-06-09,gasto,9990,Comunicación,Internet,SUCURSAL BTC Transf. para khipu CLBS A,Banco Falabella,Cta Corriente
+2026-06-09,gasto,2100,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO HERNANDE Las Condes,Banco Falabella,Cta Corriente
+2026-06-11,gasto,7010,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-06-12,gasto,10300,Compras varias,Otros,SUCURSAL BTC LA ESTRELLA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-12,gasto,5570,Compras varias,Otros,SUCURSAL BTC WEBPAY,Banco Falabella,Cta Corriente
+2026-06-15,ingreso,5570,Ingreso,Devolución/Reembolso,CASA MATRIZ DEV.ACHS SALUD,Banco Falabella,Cta Corriente
+2026-06-15,gasto,3900,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-06-16,gasto,3990,Compras varias,Otros,SUCURSAL BTC AHUM L398 ALESSANDRI 2 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-16,ingreso,35000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de UNDURRAGA JARA MARIA,Banco Falabella,Cta Vista
+2026-06-17,gasto,5570,Compras varias,Otros,FULL PACK LYON WEBPAY,Banco Falabella,Cta Vista
+2026-06-17,gasto,51287,Distracciones,Viajes,FULL PACK LYON AIRBNB HM444ES4TY LONDON GBR,Banco Falabella,Cta Vista
+2026-06-17,ingreso,25000,Ingreso,Transferencia recibida,FULL PACK LYON Transf. de MARGARITA PAOLA GUZMAN,Banco Falabella,Cta Vista
+2026-06-18,gasto,2600,Compras varias,Compras varias (MercadoPago),SUCURSAL BTC MERCADOPAGO HERNANDE Las Condes,Banco Falabella,Cta Corriente
+2026-06-18,gasto,30000,Compras varias,Otros,SUCURSAL BTC BANCO DEL ESTADO MACUL LP,Banco Falabella,Cta Corriente
+2026-06-18,gasto,4580,Compras varias,Otros,SUCURSAL BTC ESPIGA DEL SUR SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-18,gasto,1300,Salud,Farmacia/Medicamentos,SUCURSAL BTC FARMACIA SANTA SOFIA S SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-18,gasto,5608,Deudas,Tarjeta Líder/CMR (pago vía khipu),FULL PACK LYON Transf. para khipu CLBS A,Banco Falabella,Cta Vista
+2026-06-18,gasto,29370,Compras varias,Otros,FULL PACK LYON WEBPAY,Banco Falabella,Cta Vista
+2026-06-18,gasto,139281,Deudas,Tarjeta Líder/CMR (pago vía khipu),FULL PACK LYON Transf. para Khipu CL E,Banco Falabella,Cta Vista
+2026-06-19,gasto,2100,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-06-19,gasto,16300,Compras varias,Otros,SUCURSAL BTC GUILLERMO AUGUSTO ENRI SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-19,gasto,1690,Alimentación,Almacén/Feria,SUCURSAL BTC COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Corriente
+2026-06-19,gasto,45813,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO TREKASHO Las Condes,Banco Falabella,Cta Vista
+2026-06-22,gasto,12200,Distracciones,Salidas a comer/Delivery,SUCURSAL BTC BOTILLERIA EL CHOLO EL QUISCO CHL,Banco Falabella,Cta Corriente
+2026-06-22,gasto,2900,Compras varias,Otros,SUCURSAL BTC SumUp Costanera Expr El quisco CHL,Banco Falabella,Cta Corriente
+2026-06-22,gasto,45614,Compras varias,Otros,SUCURSAL BTC SCHNYDER Y FLORSHEIM L MACUL CHL,Banco Falabella,Cta Corriente
+2026-06-22,gasto,18606,Alimentación,Almacén/Feria,SUCURSAL BTC DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-22,gasto,12409,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Unired,Banco Falabella,Cta Corriente
+2026-06-24,gasto,2200,Compras varias,Compras varias (MercadoPago),FULL PACK LYON MERCADOPAGO HERNANDE Las Condes,Banco Falabella,Cta Vista
+2026-06-24,gasto,7198,Alimentación,Almacén/Feria,FULL PACK LYON DONA CARNE MACUL 1 SANTIAGO CHL,Banco Falabella,Cta Vista
+2026-06-25,gasto,8120,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Comercial cas,Banco Falabella,Cta Corriente
+2026-06-25,ingreso,5570,Ingreso,Devolución/Reembolso,CASA MATRIZ DEV.ACHS SALUD,Banco Falabella,Cta Vista
+2026-06-26,gasto,36000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Carolina Vald,Banco Falabella,Cta Corriente
+2026-06-30,gasto,5570,Compras varias,Otros,SUCURSAL BTC WEBPAY,Banco Falabella,Cta Corriente
+2026-06-30,gasto,44560,Alimentación,Supermercado,SUCURSAL BTC HIP LIDER MACUL SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-30,gasto,9500,Compras varias,Otros,SUCURSAL BTC EK GROUP SPA SANTIAGO CHL,Banco Falabella,Cta Corriente
+2026-06-30,gasto,55000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Pablo andres,Banco Falabella,Cta Corriente
+2026-06-30,gasto,10500,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Gabriela oyar,Banco Falabella,Cta Corriente
+2026-06-30,gasto,10000,Transferencias,Transferencia a terceros,SUCURSAL BTC Transf. para Sylvia Avila,Banco Falabella,Cta Corriente
+2026-06-30,gasto,3234,Compras varias,Otros,FULL PACK LYON REAL DEBRID LEVALLOIS-PER FRA,Banco Falabella,Cta Vista
+2026-06-30,gasto,2250,Alimentación,Almacén/Feria,FULL PACK LYON COMERCIALIZADORA DAVID SANTIAGO,Banco Falabella,Cta Vista
+2026-06-30,gasto,19500,Alimentación,Almacén/Feria,FULL PACK LYON COMERCIALIZADORA DE FR CORDILLERA,Banco Falabella,Cta Vista
