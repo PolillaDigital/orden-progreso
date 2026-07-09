@@ -184,6 +184,12 @@
   }
   .ledger-row .bar-track{flex:1;height:8px;background:var(--paper);border:1px solid var(--rule-strong);position:relative;}
   .ledger-row .bar-fill{position:absolute;top:0;left:0;bottom:0;background:var(--teal);}
+  .ledger-row .bar-fill.warn{background:var(--gold);}
+  .ledger-row .bar-fill.danger{background:var(--brick);}
+  .ledger-row .limite-estado{width:90px;flex-shrink:0;text-align:right;font-size:11px;font-weight:600;font-family:var(--font-mono);}
+  .ledger-row .limite-estado.ok{color:var(--teal);}
+  .ledger-row .limite-estado.warn{color:var(--gold);}
+  .ledger-row .limite-estado.danger{color:var(--brick);}
   .ledger-row .cat-name{width:110px;flex-shrink:0;font-weight:500;}
   .ledger-row .cat-amount{
     width:120px;flex-shrink:0;text-align:right;font-family:var(--font-mono);
@@ -355,6 +361,7 @@
           <div class="stat"><div class="label">Disponible</div><div class="value" id="statDisponible">—</div></div>
           <div class="stat"><div class="label">Total ahorrado</div><div class="value" id="statAhorrado">—</div></div>
         </div>
+        <p class="hint" id="extraHint" style="display:none;margin:-14px 0 20px;"></p>
 
         <div class="ruler-block">
           <div class="ruler-header">
@@ -366,6 +373,11 @@
             <div class="ruler-marker" id="rulerMarker" style="left:0%">▲</div>
           </div>
           <div class="ruler-pct" id="rulerPct">0%</div>
+        </div>
+
+        <div class="panel" id="limitesPanel" style="display:none;margin-bottom:26px;">
+          <h3>Límites por categoría este mes</h3>
+          <div id="limitesLedger" class="ledger"></div>
         </div>
 
         <div class="two-col">
@@ -406,6 +418,7 @@
             <div class="field" style="grid-column:1/-1;"><label for="movDesc">Descripción (opcional)</label><input type="text" id="movDesc" placeholder="Ej: Supermercado Líder"></div>
           </div>
           <button class="btn" id="addMovBtn">Guardar movimiento</button>
+          <div id="movSugerencia" style="display:none;margin-top:14px;padding:14px 16px;border:1px solid var(--gold);background:var(--gold-soft);border-radius:2px;font-size:13.5px;"></div>
         </div>
 
         <div class="filters">
@@ -502,7 +515,17 @@
           <button class="btn secondary" id="notifBtn">Activar avisos push del navegador</button>
           <p class="hint" id="notifStatus"></p>
         </div>
+
+        <div class="config-block" style="margin-top:34px;max-width:520px;">
+          <label style="font-size:11px;font-weight:600;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.04em;display:block;margin-bottom:8px;">Importar datos</label>
+          <p class="hint" style="margin-bottom:10px;">Sube el archivo JSON con tus movimientos, ahorro y límites (por ejemplo, el que armamos desde tus cartolas). No duplica movimientos ya cargados.</p>
+          <input type="file" id="importFile" accept="application/json" style="margin-bottom:10px;">
+          <br>
+          <button class="btn secondary" id="importBtn">Importar JSON</button>
+          <div id="importResumen" class="panel" style="display:none;margin-top:14px;"></div>
+        </div>
       </section>
+
 
     </main>
   </div>
@@ -613,8 +636,11 @@
     return state.movimientos.filter(function(m){ return monthKeyOf(m.fecha) === mesKey; });
   }
   function ingresosDelMes(mesKey){
-    var extra = movsDeMes(mesKey).filter(function(m){return m.tipo==='ingreso';}).reduce(function(a,m){return a+Number(m.monto);},0);
-    return Number(state.perfil.ingresoMensual||0) + extra;
+    var registrados = movsDeMes(mesKey).filter(function(m){return m.tipo==='ingreso' && !m.extra;}).reduce(function(a,m){return a+Number(m.monto);},0);
+    return Number(state.perfil.ingresoMensual||0) + registrados;
+  }
+  function ingresosExtraDelMes(mesKey){
+    return movsDeMes(mesKey).filter(function(m){return m.tipo==='ingreso' && m.extra;}).reduce(function(a,m){return a+Number(m.monto);},0);
   }
   function gastosDelMes(mesKey){
     return movsDeMes(mesKey).filter(function(m){return m.tipo==='gasto';}).reduce(function(a,m){return a+Number(m.monto);},0);
@@ -650,10 +676,21 @@
     document.getElementById('mesLabel').textContent =
       new Date(mesKey + "-01T00:00:00").toLocaleDateString('es-CL', {month:'long', year:'numeric'});
 
+    renderLimitesPanel();
+
     document.getElementById('statIngresos').textContent = fmtCLP(ingresos);
     document.getElementById('statGastos').textContent = fmtCLP(gastos);
     document.getElementById('statDisponible').textContent = fmtCLP(disponible);
     document.getElementById('statAhorrado').textContent = fmtCLP(ahorrado);
+
+    var extraHint = document.getElementById('extraHint');
+    var extraMes = ingresosExtraDelMes(mesKey);
+    if (extraMes > 0) {
+      extraHint.style.display = 'block';
+      extraHint.textContent = 'Además, ' + fmtCLP(extraMes) + ' en ingresos extra este mes (no incluidos arriba, son sobre tu sueldo base).';
+    } else {
+      extraHint.style.display = 'none';
+    }
 
     var banner = document.getElementById('alertBanner');
     if (disponible < umbral) {
@@ -729,6 +766,55 @@
     }catch(e){}
   }
 
+  async function renderLimitesPanel(){
+    var panel = document.getElementById('limitesPanel');
+    var ledger = document.getElementById('limitesLedger');
+    var limites;
+    try{
+      limites = await api('limites');
+    }catch(e){
+      return; // si falla, simplemente no se muestra el panel
+    }
+    if (!limites || !limites.length) { panel.style.display = 'none'; return; }
+    panel.style.display = 'block';
+
+    ledger.innerHTML = limites.map(function(lim){
+      var pctBar = Math.min(100, Math.max(0, lim.pct));
+      var estado = 'ok', texto = 'ok';
+      if (lim.tipo === 'minimo') {
+        estado = lim.cumplido ? 'ok' : (lim.pct >= 60 ? 'warn' : 'danger');
+        texto = lim.cumplido ? 'cumplido' : (lim.pct + '%');
+      } else {
+        estado = lim.pct >= 100 ? 'danger' : (lim.pct >= 80 ? 'warn' : 'ok');
+        texto = lim.pct + '%';
+      }
+      var barClass = estado === 'ok' ? '' : (estado === 'warn' ? 'warn' : 'danger');
+
+      if (estado === 'danger' && lim.tipo === 'maximo') maybeNotifyLimite(lim);
+
+      return '<div class="ledger-row">' +
+        '<span class="cat-name">'+escapeHtml(lim.categoria)+'</span>' +
+        '<span class="bar-track"><span class="bar-fill '+barClass+'" style="width:'+pctBar+'%"></span></span>' +
+        '<span class="cat-amount">'+fmtCLP(lim.gastado)+' / '+fmtCLP(lim.monto)+'</span>' +
+        '<span class="limite-estado '+estado+'">'+texto+'</span>' +
+        '</div>';
+    }).join('');
+  }
+
+  var limitesNotificados = {};
+  function maybeNotifyLimite(lim){
+    if (typeof Notification === 'undefined') return;
+    if (Notification.permission !== 'granted') return;
+    var key = currentMonthKey() + ':' + lim.categoria;
+    if (limitesNotificados[key]) return;
+    limitesNotificados[key] = true;
+    try{
+      new Notification('Límite superado: ' + lim.categoria, {
+        body: 'Llevas ' + fmtCLP(lim.gastado) + ' de un máximo de ' + fmtCLP(lim.monto) + ' este mes.'
+      });
+    }catch(e){}
+  }
+
   // ---------------- RENDER: MOVIMIENTOS ----------------
   function populateCategoriaSelect(){
     var sel = document.getElementById('movCategoria');
@@ -765,10 +851,11 @@
     body.innerHTML = list.map(function(m){
       var sign = m.tipo === 'ingreso' ? '+' : '−';
       var cls = m.tipo === 'ingreso' ? 'pos' : 'neg';
+      var badge = m.extra ? ' <span class="badge-pend" style="background:var(--gold-soft);color:var(--gold);">extra</span>' : '';
       return '<tr>' +
         '<td>'+m.fecha+'</td>' +
         '<td>'+(m.tipo==='ingreso'?'Ingreso':'Gasto')+'</td>' +
-        '<td>'+escapeHtml(m.categoria)+'</td>' +
+        '<td>'+escapeHtml(m.categoria)+badge+'</td>' +
         '<td>'+escapeHtml(m.descripcion||'—')+'</td>' +
         '<td class="amount '+cls+'">'+sign+' '+fmtCLP(m.monto)+'</td>' +
         '<td class="del"><button data-del-mov="'+m.id+'" aria-label="Eliminar movimiento">×</button></td>' +
@@ -920,19 +1007,102 @@
         populateCategoriaSelect();
       }
 
-      var nuevo = {id: uid(), tipo: currentMovTipo, monto: monto, categoria: categoria, descripcion: desc, fecha: fecha};
+      var sugerenciaEl = document.getElementById('movSugerencia');
+      sugerenciaEl.style.display = 'none';
+      sugerenciaEl.innerHTML = '';
+
       try{
-        await api('movimientos', {method:'POST', body: JSON.stringify(nuevo)});
-        state.movimientos.push(nuevo);
+        if (currentMovTipo === 'ingreso') {
+          // Divide el ingreso en "base" (dentro de tu sueldo mensual) y "extra" (lo que sobra),
+          // según la regla: todo lo que exceda tu ingreso mensual configurado es extra.
+          var mesKey = monthKeyOf(fecha);
+          var ingresoBase = Number(state.perfil.ingresoMensual || 0);
+          var yaRegistradoBase = state.movimientos
+            .filter(function(m){ return m.tipo === 'ingreso' && !m.extra && monthKeyOf(m.fecha) === mesKey; })
+            .reduce(function(a,m){ return a + Number(m.monto); }, 0);
+          var disponibleBase = Math.max(0, ingresoBase - yaRegistradoBase);
+          var montoBase = Math.min(monto, disponibleBase);
+          var montoExtra = monto - montoBase;
+
+          var nuevos = [];
+          if (montoBase > 0) nuevos.push({id: uid(), tipo:'ingreso', monto: montoBase, categoria: categoria, descripcion: desc, fecha: fecha, extra: false});
+          if (montoExtra > 0) nuevos.push({id: uid(), tipo:'ingreso', monto: montoExtra, categoria: categoria, descripcion: (desc ? desc + ' ' : '') + '(extra sobre tu sueldo base)', fecha: fecha, extra: true});
+          if (!nuevos.length) nuevos.push({id: uid(), tipo:'ingreso', monto: monto, categoria: categoria, descripcion: desc, fecha: fecha, extra: false});
+
+          for (var i=0; i<nuevos.length; i++){
+            await api('movimientos', {method:'POST', body: JSON.stringify(nuevos[i])});
+            state.movimientos.push(nuevos[i]);
+          }
+
+          showToast('Movimiento guardado.');
+
+          // Sugerencia de apartar el % de ahorro configurado, con un solo tap
+          var pctAhorro = 10;
+          try{
+            var limitesActuales = await api('limites');
+            var limAhorro = limitesActuales.find(function(l){ return l.categoria === 'Ahorro'; });
+            if (limAhorro) pctAhorro = limAhorro.porcentaje;
+          }catch(e){}
+          var montoAhorroSugerido = Math.round((montoBase || monto) * pctAhorro / 100);
+          var cuentaSugerida = state.ahorros.cuentas[0];
+
+          var html = '';
+          if (montoAhorroSugerido > 0 && cuentaSugerida) {
+            html += '<p style="margin:0 0 10px;">¿Apartas <strong>' + fmtCLP(montoAhorroSugerido) + '</strong> (' + pctAhorro + '%) a <strong>' + escapeHtml(cuentaSugerida.nombre) + '</strong> ahora?</p>' +
+              '<button class="btn small" id="sugApartarBtn" data-monto="' + montoAhorroSugerido + '" data-cuenta="' + cuentaSugerida.id + '">Apartar ahora</button> ' +
+              '<button class="btn small secondary" id="sugIgnorarBtn">Ahora no</button>';
+          }
+          if (montoExtra > 0) {
+            html += '<p style="margin:14px 0 10px;">De este ingreso, <strong>' + fmtCLP(montoExtra) + '</strong> supera tu sueldo base — no se suma a tu disponible del presupuesto. ¿Lo destinas a ahorro o lo dejas para distracciones?</p>' +
+              '<button class="btn small" id="sugExtraAhorroBtn" data-monto="' + montoExtra + '">Ahorro extra</button> ' +
+              '<button class="btn small secondary" id="sugExtraGastoBtn">Para distracciones</button>';
+          }
+          if (html) {
+            sugerenciaEl.innerHTML = html;
+            sugerenciaEl.style.display = 'block';
+          }
+        } else {
+          var nuevoGasto = {id: uid(), tipo: currentMovTipo, monto: monto, categoria: categoria, descripcion: desc, fecha: fecha, extra: false};
+          await api('movimientos', {method:'POST', body: JSON.stringify(nuevoGasto)});
+          state.movimientos.push(nuevoGasto);
+          showToast('Movimiento guardado.');
+        }
+
         document.getElementById('movMonto').value = '';
         document.getElementById('movDesc').value = '';
         document.getElementById('movCategoriaOtra').value = '';
         document.getElementById('movCategoriaOtraWrap').style.display = 'none';
-        showToast('Movimiento guardado.');
         renderMovimientos();
         renderDashboard();
       }catch(e){ showToast('No se pudo guardar: ' + e.message); }
     });
+
+    document.getElementById('movSugerencia').addEventListener('click', async function(e){
+      var apartar = e.target.closest('#sugApartarBtn');
+      var extraAhorro = e.target.closest('#sugExtraAhorroBtn');
+      var ignorar = e.target.closest('#sugIgnorarBtn, #sugExtraGastoBtn');
+
+      if (apartar || extraAhorro) {
+        var btn = apartar || extraAhorro;
+        var montoDeposito = Number(btn.getAttribute('data-monto'));
+        var cuentaId = btn.getAttribute('data-cuenta') || (state.ahorros.cuentas[0] && state.ahorros.cuentas[0].id);
+        if (!cuentaId) { showToast('No hay cuentas de ahorro configuradas.'); return; }
+        var payload = {id: uid(), cuentaId: cuentaId, tipo:'deposito', monto: montoDeposito, motivo: 'Apartado automático desde ingreso', fecha: todayISO()};
+        try{
+          var result = await api('ahorros/movimiento', {method:'POST', body: JSON.stringify(payload)});
+          var idx = state.ahorros.cuentas.findIndex(function(c){return c.id===result.cuenta.id;});
+          if (idx > -1) state.ahorros.cuentas[idx] = result.cuenta;
+          state.ahorros.movimientos.push(result.movimiento);
+          showToast('Apartado ' + fmtCLP(montoDeposito) + ' a ahorro.');
+          renderAhorros();
+          renderDashboard();
+        }catch(err){ showToast(err.message); }
+      }
+      if (apartar || extraAhorro || ignorar) {
+        document.getElementById('movSugerencia').style.display = 'none';
+      }
+    });
+
     document.getElementById('filterTipo').addEventListener('change', renderMovimientos);
     document.getElementById('filterMes').addEventListener('change', renderMovimientos);
     document.getElementById('movTableBody').addEventListener('click', async function(e){
@@ -1047,6 +1217,40 @@
     document.getElementById('notifBtn').addEventListener('click', function(){
       if (typeof Notification === 'undefined') { showToast('Tu navegador no soporta notificaciones.'); return; }
       Notification.requestPermission().then(function(){ renderConfig(); });
+    });
+    document.getElementById('importBtn').addEventListener('click', async function(){
+      var fileInput = document.getElementById('importFile');
+      var file = fileInput.files[0];
+      if (!file) { showToast('Elige un archivo JSON primero.'); return; }
+
+      var resumenEl = document.getElementById('importResumen');
+      resumenEl.style.display = 'block';
+      resumenEl.innerHTML = 'Importando, esto puede tardar unos segundos…';
+
+      try {
+        var text = await file.text();
+        var data = JSON.parse(text);
+        var result = await api('importar', {method:'POST', body: JSON.stringify(data)});
+
+        resumenEl.innerHTML =
+          '<h3>Importación completa</h3>' +
+          '<ul class="mini-list">' +
+          '<li><span class="who">Movimientos nuevos</span><span>' + result.movimientosInsertados + '</span></li>' +
+          '<li><span class="who">Movimientos ya existentes (omitidos)</span><span>' + result.movimientosOmitidos + '</span></li>' +
+          '<li><span class="who">Movimientos de ahorro nuevos</span><span>' + result.ahorroInsertados + '</span></li>' +
+          '<li><span class="who">Movimientos de ahorro omitidos</span><span>' + result.ahorroOmitidos + '</span></li>' +
+          '<li><span class="who">Límites guardados</span><span>' + result.limitesGuardados + '</span></li>' +
+          '<li><span class="who">Categorías nuevas</span><span>' + (result.categoriasCreadas.length ? result.categoriasCreadas.join(', ') : '—') + '</span></li>' +
+          '<li><span class="who">Cuentas de ahorro nuevas</span><span>' + (result.cuentasCreadas.length ? result.cuentasCreadas.join(', ') : '—') + '</span></li>' +
+          '</ul>';
+
+        showToast('Importación completa.');
+        await loadAll();
+        populateCategoriaSelect();
+        renderAll();
+      } catch (e) {
+        resumenEl.innerHTML = '<p style="color:var(--brick);">Error al importar: ' + e.message + '</p>';
+      }
     });
   }
 
