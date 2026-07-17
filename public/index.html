@@ -674,8 +674,7 @@
     return state.movimientos.filter(function(m){ return monthKeyOf(m.fecha) === mesKey; });
   }
   function ingresosDelMes(mesKey){
-    var registrados = movsDeMes(mesKey).filter(function(m){return m.tipo==='ingreso' && !m.extra;}).reduce(function(a,m){return a+Number(m.monto);},0);
-    return Number(state.perfil.ingresoMensual||0) + registrados;
+    return movsDeMes(mesKey).filter(function(m){return m.tipo==='ingreso' && !m.extra;}).reduce(function(a,m){return a+Number(m.monto);},0);
   }
   function ingresosExtraDelMes(mesKey){
     return movsDeMes(mesKey).filter(function(m){return m.tipo==='ingreso' && m.extra;}).reduce(function(a,m){return a+Number(m.monto);},0);
